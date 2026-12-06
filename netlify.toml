@@ -1,0 +1,21 @@
+# Netlify: static site, no build step — serve the repo root as-is.
+[build]
+  publish = "."
+  command = ""
+
+# Nicer URLs: /about and /nonworkwork (matching the live site) as well as /about.html
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/nonworkwork"
+  to = "/art.html"
+  status = 200
+
+# Keep the preview out of search results — it's a draft of zoe-kessler.com
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
