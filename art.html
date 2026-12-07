@@ -7,31 +7,85 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/coverflow.css">
 </head>
-<body data-page="art">
+<body class="art">
 
 <header>
   <a class="name" id="nameLink" href="index.html">Zoe Kessler</a>
   <nav>
     <a href="index.html" id="workLink">Work</a>
-    <a href="art.html" id="artLink" aria-current="page">Non-Work Work</a>
+    <a href="art.html" aria-current="page">Non-Work Work</a>
     <a href="about.html" id="aboutLink">About</a>
-    <a href="http://instagram.com/zdknyc" target="_blank" rel="noopener" class="ig">Instagram</a>
   </nav>
 </header>
 
-<section class="intro">
-  <h1 id="title">Non-Work Work</h1>
-</section>
+<div class="stage" id="stage" aria-roledescription="carousel" aria-label="Non-Work Work">
+  <div class="track" id="track"></div>
+</div>
 
-<main class="flow art" id="content"></main>
+<button class="arrow prev" id="prev" aria-label="Previous piece">&#8249;</button>
+<button class="arrow next" id="next" aria-label="Next piece">&#8250;</button>
 
-<div class="foot-space"></div>
+<div class="caption" aria-live="polite">
+  <h2 id="title">Non-Work Work</h2>
+  <div class="count" id="count"></div>
+  <div class="hint">Drag, scroll or use ← → &nbsp;·&nbsp; click the centre piece to enlarge</div>
+</div>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer"><img alt=""></div>
+<input class="scrub" id="scrub" type="range" min="0" step="1" aria-label="Scrub through the pieces">
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer">
+  <img alt="">
+  <button class="arrow prev lb-prev" aria-label="Previous piece">&#8249;</button>
+  <button class="arrow next lb-next" aria-label="Next piece">&#8250;</button>
+</div>
 
 <script src="data/art.js"></script>
-<script src="js/page.js"></script>
+<script src="js/coverflow.js"></script>
+<script>
+/* The pieces come from data/art.js (every gallery and image on the page, in order).
+   To add, remove or reorder art, edit that file. */
+const pieces = window.ART_PAGE.content
+  .flatMap(block => block.images || [])
+  .map(im => ({ img: im.src, alt: im.alt || '' }));
+
+const lb = document.getElementById('lightbox');
+const lbImg = lb.querySelector('img');
+let at = 0;
+function show(i) {
+  at = (i + pieces.length) % pieces.length;
+  lbImg.src = pieces[at].img;
+  lbImg.alt = pieces[at].alt;
+  flow.goToIndex(at);              // keep the cover flow in step behind the viewer
+}
+const isOpen = () => lb.classList.contains('open');
+
+const flow = coverFlow({
+  items: pieces,
+  fit: true,
+  open: i => { show(i); lb.classList.add('open'); },
+  paused: isOpen,
+});
+
+lb.addEventListener('click', e => {
+  if (e.target.classList.contains('lb-prev')) return show(at - 1);
+  if (e.target.classList.contains('lb-next')) return show(at + 1);
+  lb.classList.remove('open');
+});
+addEventListener('keydown', e => {
+  if (!isOpen()) return;
+  if (e.key === 'Escape') lb.classList.remove('open');
+  if (e.key === 'ArrowRight') show(at + 1);
+  if (e.key === 'ArrowLeft') show(at - 1);
+});
+
+// Coming from the cover flow (art.html#slug) → header links return to that spot
+const from = location.hash.slice(1);
+if (from) {
+  ['workLink', 'nameLink'].forEach(id => document.getElementById(id).href = `index.html#${from}`);
+  document.getElementById('aboutLink').href = `about.html#${from}`;
+}
+</script>
 </body>
 </html>
