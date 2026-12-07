@@ -40,9 +40,19 @@ Each page is `{ slug, title, content: [...] }`; blocks:
 3. Add a row to the `projects` array in `index.html` where it should sit in the flow.
 4. Check it in the preview: homepage cover, project page, prev/next links.
 
+## Publishing (live site)
+- GitHub repo `kevintosi/zoe_kessler_coverflow`, branch `main`, is served by
+  GitHub Pages at **zoe-kessler.com** (DNS points there; `CNAME` file). Pushing
+  `main` updates the real live site in ~1 minute — only push when the owner
+  asks to publish.
+- Owner signs in as GitHub user `zoekessler-ecd` (has push access). GitHub CLI
+  is at `~/.local/bin/gh` (not on PATH); git uses it for credentials.
+- Commits use the noreply email set in this repo's git config, never a real email.
+- After pushing: `~/.local/bin/gh run list -R kevintosi/zoe_kessler_coverflow -L 1`
+  until the Pages run succeeds, then check zoe-kessler.com.
+
 ## Notes
 - `tools/extract.py` regenerates `data/` from Squarespace and would overwrite
   hand edits — don't run it now that content is edited here.
-- `netlify.toml` sets noindex on every page (it's a draft of zoe-kessler.com);
-  remove that header when this becomes the real site.
-- `CNAME` points at zoe-kessler.com (GitHub Pages style).
+- `netlify.toml` is left over from an earlier Netlify draft; GitHub Pages
+  ignores it (its noindex header does not apply to the live site).
