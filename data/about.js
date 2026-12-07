@@ -7,7 +7,7 @@ window.ABOUT_PAGE = {
    "type": "image",
    "images": [
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/737ffd45-44b0-4ff3-941a-9fedd591eb86/ZK+Headshots6738.jpg",
+     "src": "media/about/zk-headshots6738.jpg",
      "alt": ""
     }
    ],
@@ -65,7 +65,7 @@ window.ABOUT_PAGE = {
    "type": "image",
    "images": [
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/bb327e65-9577-4904-ad50-c19922bf9422/ZK+Headshots7017.jpg",
+     "src": "media/about/zk-headshots7017.jpg",
      "alt": ""
     }
    ],

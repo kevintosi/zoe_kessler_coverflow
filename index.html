@@ -67,9 +67,18 @@
     box-shadow: 0 30px 60px rgba(0,0,0,.45);
     overflow: hidden;
   }
-  .cover .face img {
+  .cover .face img, .cover .face video {
     width: 100%; height: 100%; object-fit: cover; display: block;
     pointer-events: none;
+  }
+  /* Chrome/Safari: reflect the live face (so moving covers reflect too).
+     Firefox has no box-reflect and falls back to the still .reflect copy below. */
+  @supports (-webkit-box-reflect: below) {
+    .cover .face {
+      -webkit-box-reflect: below 4px linear-gradient(transparent 55%, rgba(0,0,0,.35));
+      overflow: visible;
+    }
+    .cover .reflect { display: none; }
   }
   /* reflection: a flipped copy below, faded with a mask (works in every browser) */
   .cover .reflect {
@@ -192,12 +201,19 @@ const projects = [
   ['Supercell',                       '/supercell',                 '1514997369483-PG2W7M3PWRQUKAVZYV8C/boombeach.gif'],
   ['Hinge',                           '/hinge',                     '1558633284923-7DHQ61KYBWI81XDV3ATN/1_Page_01.jpg'],
   ['Dentyne Ice: Flaunt Your Breath', '/dentyne',                   '1455813411813-5PS43PC1M7V8Q2NDPVJZ/Screen+Shot+2016-02-18+at+11.32.38+AM.png'],
-].map(([title, path, img]) => ({
-  title,
-  slug: path.slice(1),
-  href: 'project.html?p=' + path.slice(1),   // dark project page (was SITE + path)
-  img: IMG + img + '?format=750w',
-}));
+].map(([title, path, img]) => {
+  const slug = path.slice(1);
+  const isGif = /\.gif$/i.test(img);
+  const ext = img.slice(img.lastIndexOf('.')).toLowerCase();
+  return {
+    title, slug,
+    href: 'project.html?p=' + slug,
+    // Covers live in media/covers (see tools/localize_media.py): animated GIFs were
+    // converted to small looping MP4s with a .jpg poster frame.
+    video: isGif ? `media/covers/${slug}.mp4` : null,
+    img: isGif ? `media/covers/${slug}.jpg` : `media/covers/${slug}${ext}`,
+  };
+});
 
 /* ---------- build DOM ---------- */
 const track = document.getElementById('track');
@@ -216,8 +232,11 @@ const covers = projects.map((p, i) => {
   a.href = p.href;
   a.draggable = false;
   a.setAttribute('aria-label', p.title);
+  const face = p.video
+    ? `<video src="${p.video}" poster="${p.img}" muted loop playsinline preload="${i < 6 || i > N - 4 ? 'auto' : 'metadata'}" draggable="false"></video>`
+    : `<img src="${p.img}" alt="" loading="${i < 6 ? 'eager' : 'lazy'}" draggable="false">`;
   a.innerHTML =
-    `<div class="face"><img src="${p.img}" alt="" loading="${i < 6 ? 'eager' : 'lazy'}" draggable="false"></div>` +
+    `<div class="face">${face}</div>` +
     `<div class="reflect"><img src="${p.img}" alt="" loading="lazy" draggable="false"></div>` +
     `<div class="shade"></div>`;
   a.addEventListener('click', e => {
@@ -258,6 +277,12 @@ function render() {
     c.children[2].style.opacity = Math.min(0.55, Math.abs(d) * 0.12);
     // fade out the covers at the far ends so the wrap-around jump is never seen
     c.style.opacity = Math.max(0, Math.min(1, (N / 2 - Math.abs(d)) / 1.5));
+    // Only the covers near the centre animate; far ones rest on their poster frame
+    const v = videos[i];
+    if (v) {
+      const want = Math.abs(d) < 3.5 && !reduce;
+      if (want !== v._on) { v._on = want; want ? v.play().catch(() => {}) : v.pause(); }
+    }
   }
   const idx = current();
   if (idx !== lastIdx) {
@@ -269,6 +294,7 @@ function render() {
   }
 }
 let lastIdx = -1;
+const videos = covers.map(c => c.querySelector('video'));
 
 /* ---------- animation loop (spring toward target) ---------- */
 let raf = 0;

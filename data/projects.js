@@ -29,7 +29,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/97d999ec-1151-4215-aac7-65fa188f852d/chrome-capture-2026-2-18+%282%29.gif",
+      "src": "media/volkswagen-drivers-wanted/chrome-capture-2026-2-18-2.gif",
       "alt": ""
      }
     ],
@@ -50,27 +50,27 @@ window.PROJECT_PAGES = [
     "type": "gallery",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1771445371753-TQHDFCR5FR9927A3UK0C/IMG_4036.PNG",
+      "src": "media/volkswagen-drivers-wanted/img-4036.png",
       "alt": "IMG_4036.PNG"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1771445375559-G6R8IERUFFUOY8GX9709/IMG_4035.PNG",
+      "src": "media/volkswagen-drivers-wanted/img-4035.png",
       "alt": "IMG_4035.PNG"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1771445376579-PIGBDIT0ZI1ASJXC9JJS/IMG_4034.PNG",
+      "src": "media/volkswagen-drivers-wanted/img-4034.png",
       "alt": "IMG_4034.PNG"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1771445383358-WS9JILSQZJWI9GUUVPSB/IMG_4033.PNG",
+      "src": "media/volkswagen-drivers-wanted/img-4033.png",
       "alt": "IMG_4033.PNG"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1771445383828-02IOKWO1G2B5JDAWIYNF/IMG_4032.PNG",
+      "src": "media/volkswagen-drivers-wanted/img-4032.png",
       "alt": "IMG_4032.PNG"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1771445386604-WFA8VFNB5DPNQ5GZAF7D/IMG_4029.PNG",
+      "src": "media/volkswagen-drivers-wanted/img-4029.png",
       "alt": "IMG_4029.PNG"
      }
     ]
@@ -89,8 +89,7 @@ window.PROJECT_PAGES = [
    {
     "type": "video",
     "ratio": 0.4615,
-    "src": "https://video.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/d90b7228-2dbd-49f4-be52-c36ec0641c39/playlist.m3u8",
-    "hls": true
+    "src": "media/volkswagen-drivers-wanted/video-d90b7228.mp4"
    },
    {
     "type": "text",
@@ -101,7 +100,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/741ac844-ccaf-480b-a79b-b9e931196227/marketingbrew.png",
+      "src": "media/volkswagen-drivers-wanted/marketingbrew.png",
       "alt": ""
      }
     ],
@@ -111,7 +110,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/0cac27ae-c5cf-4675-81fa-6478e728ce9a/Screenshot+2026-02-18+at+8.46.13+AM.png",
+      "src": "media/volkswagen-drivers-wanted/screenshot-2026-02-18-at-8-46-13-am.png",
       "alt": ""
      }
     ],
@@ -121,7 +120,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/f8c75f6d-84bc-4168-ab0b-49abee5a3afe/Screenshot+2026-02-18+at+8.46.02+AM.png",
+      "src": "media/volkswagen-drivers-wanted/screenshot-2026-02-18-at-8-46-02-am.png",
       "alt": ""
      }
     ],
@@ -131,7 +130,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/6ddd445a-6169-4877-ac1b-b00b02bc4d19/Screenshot+2026-02-18+at+9.00.58+AM.png",
+      "src": "media/volkswagen-drivers-wanted/screenshot-2026-02-18-at-9-00-58-am.png",
       "alt": ""
      }
     ],
@@ -174,15 +173,15 @@ window.PROJECT_PAGES = [
     "type": "gallery",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1493326297508-OJJ3Z5Y9MBT293CN2078/yesgood1.jpg",
+      "src": "media/yesgood/yesgood1.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1493326296874-VUKRANXG7GKN02I43CRQ/yesgood.jpg",
+      "src": "media/yesgood/yesgood.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1493326694352-WZD74YYXJO1RIKWG8R1S/yesgood-website.jpg",
+      "src": "media/yesgood/yesgood-website.jpg",
       "alt": ""
      }
     ]
@@ -222,7 +221,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/f07b9dd3-38c0-41a9-9dab-13189408f520/Screen+Shot+2022-12-12+at+1.39.24+PM.png",
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-12-at-1-39-24-pm.png",
       "alt": ""
      }
     ],
@@ -232,7 +231,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/a37d3fc1-e536-4dea-9598-fa24c3f2ad3d/Screen+Shot+2022-12-09+at+9.44.46+AM.png",
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-09-at-9-44-46-am.png",
       "alt": ""
      }
     ],
@@ -247,7 +246,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/f11b581d-9f29-48a2-a9b5-e39b1d755f6d/CHI_RedStar_2600_LincolnPark_1.jpg",
+      "src": "media/uber-get-your-ride-right/chi-redstar-2600-lincolnpark-1.jpg",
       "alt": ""
      }
     ],
@@ -257,7 +256,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/bfcc2c30-a6ae-42dc-a968-69369db4baa5/CHI_Sway_CHI-27MM_Wrigleyville_3.jpg",
+      "src": "media/uber-get-your-ride-right/chi-sway-chi-27mm-wrigleyville-3.jpg",
       "alt": ""
      }
     ],
@@ -267,7 +266,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/e6d27c65-f77c-4148-aebb-daf2c9e7563a/NY_Lamar_1237_Delancey_2_Editv2_2.jpg",
+      "src": "media/uber-get-your-ride-right/ny-lamar-1237-delancey-2-editv2-2.jpg",
       "alt": ""
      }
     ],
@@ -277,7 +276,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/dff2450d-455a-40c0-bcfb-f4ceec87f9fa/NY_Pearl_NY28_Williamsburg_1_Edit%2B%281%29.jpg",
+      "src": "media/uber-get-your-ride-right/ny-pearl-ny28-williamsburg-1-edit-1.jpg",
       "alt": ""
      }
     ],
@@ -287,7 +286,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/036a891a-3d51-4968-9d7d-85223a12143b/LA_BIG_LASP103_SantaMonica_1_Edit.jpg",
+      "src": "media/uber-get-your-ride-right/la-big-lasp103-santamonica-1-edit.jpg",
       "alt": ""
      }
     ],
@@ -297,7 +296,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/6f52e596-3eee-4d87-8a01-7e358b73a3e1/MIA_Pivot_MIADBS12.jpg",
+      "src": "media/uber-get-your-ride-right/mia-pivot-miadbs12.jpg",
       "alt": ""
      }
     ],
@@ -312,7 +311,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/2fb38a15-b240-4b09-a5b8-cda8ef4cdcee/Screen+Shot+2022-12-19+at+2.13.31+PM.png",
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-19-at-2-13-31-pm.png",
       "alt": ""
      }
     ],
@@ -429,7 +428,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/9123da75-801b-4337-a667-38d07bc36872/Screen+Shot+2023-11-15+at+9.32.47+AM.png",
+      "src": "media/uberteen/screen-shot-2023-11-15-at-9-32-47-am.png",
       "alt": ""
      }
     ],
@@ -465,7 +464,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/8ba60a1c-06a7-491e-ace7-0b599298630f/UberGetaway_Ensemble_digitalstfurn_1080x1440.jpg",
+      "src": "media/uber-reserve-the-getaway/ubergetaway-ensemble-digitalstfurn-1080x1440.jpg",
       "alt": ""
      }
     ],
@@ -481,7 +480,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/2a51326b-d5e7-4acc-9a82-25ccceb53980/UberGetaway_Cousin_digitalstfurn_1080x1440.jpg",
+          "src": "media/uber-reserve-the-getaway/ubergetaway-cousin-digitalstfurn-1080x1440.jpg",
           "alt": ""
          }
         ],
@@ -496,7 +495,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/78547293-c596-4b4f-9ae7-6ad78548800e/UberGetaway_Grandma_digitalstfurn_1080x1440.jpg",
+          "src": "media/uber-reserve-the-getaway/ubergetaway-grandma-digitalstfurn-1080x1440.jpg",
           "alt": ""
          }
         ],
@@ -510,7 +509,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/36d2ee80-b820-4f94-a73c-55160782765f/UberGetaway_Uncle_digitalstfurn_1080x1440.jpg",
+      "src": "media/uber-reserve-the-getaway/ubergetaway-uncle-digitalstfurn-1080x1440.jpg",
       "alt": ""
      }
     ],
@@ -551,7 +550,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/5595fd75-714d-489e-b83c-e5d832da7083/Screen+Shot+2024-09-27+at+10.13.18+AM.png",
+      "src": "media/pagevw/screen-shot-2024-09-27-at-10-13-18-am.png",
       "alt": ""
      }
     ],
@@ -567,7 +566,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/609c7f50-d763-4bd4-ad1e-ee169bb87910/USAT24_AdMeter_BrandSpotlight_Header_On-Site_1000x600_Generic.png",
+          "src": "media/pagevw/usat24-admeter-brandspotlight-header-on-site-1000x600-generi.png",
           "alt": ""
          }
         ],
@@ -582,7 +581,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/d179994d-5153-4bb3-9da5-c8604ed376e3/Screen+Shot+2024-09-27+at+10.28.24+AM.png",
+          "src": "media/pagevw/screen-shot-2024-09-27-at-10-28-24-am.png",
           "alt": ""
          }
         ],
@@ -596,7 +595,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/8e694c16-b04a-4955-aade-0b8ba4d059f0/Screen+Shot+2024-07-30+at+4.53.57+PM.png",
+      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-57-pm.png",
       "alt": ""
      }
     ],
@@ -606,7 +605,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/f4623f63-3b81-4b57-b84c-4b7d3ac70ce9/Screen+Shot+2024-07-30+at+4.53.36+PM.png",
+      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-36-pm.png",
       "alt": ""
      }
     ],
@@ -616,7 +615,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/d2494782-521b-481a-89d0-c6ea3d60e213/Screen+Shot+2024-07-30+at+4.53.26+PM.png",
+      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-26-pm.png",
       "alt": ""
      }
     ],
@@ -657,7 +656,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/a40ae6d8-9bbd-4ed3-b0e0-ac587187ec85/Screen+Shot+2025-06-18+at+10.38.59+AM.png",
+      "src": "media/vw-tiguan/screen-shot-2025-06-18-at-10-38-59-am.png",
       "alt": ""
      }
     ],
@@ -667,7 +666,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/78378bf2-e9d8-491e-8469-5da1208c8377/Screen+Shot+2025-06-11+at+9.07.01+AM.png",
+      "src": "media/vw-tiguan/screen-shot-2025-06-11-at-9-07-01-am.png",
       "alt": ""
      }
     ],
@@ -708,7 +707,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/495962ce-3975-4ef2-b8ba-8670e9385860/17h+Reply.png",
+      "src": "media/kraft-singles/17h-reply.png",
       "alt": ""
      }
     ],
@@ -718,7 +717,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/6631e74e-553d-46ee-9207-967d536d2297/claytondahm+am+gonna+go+buy+some.png",
+      "src": "media/kraft-singles/claytondahm-am-gonna-go-buy-some.png",
       "alt": ""
      }
     ],
@@ -728,7 +727,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/7d4ea822-380b-4a9e-8b32-4344188fcc3f/frankie.+758.png",
+      "src": "media/kraft-singles/frankie-758.png",
       "alt": ""
      }
     ],
@@ -738,7 +737,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/edd61d5d-6c02-4516-882a-0bb6a43ae373/any+way+you+cut+it+aint+no+CHEESE+GRATER.jpg",
+      "src": "media/kraft-singles/any-way-you-cut-it-aint-no-cheese-grater.jpg",
       "alt": ""
      }
     ],
@@ -748,7 +747,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/29173f0b-def3-4972-8581-fc76ce0d313e/sheehey_sends_it+Somebody+get.jpg",
+      "src": "media/kraft-singles/sheehey-sends-it-somebody-get.jpg",
       "alt": ""
      }
     ],
@@ -809,51 +808,51 @@ window.PROJECT_PAGES = [
     "type": "gallery",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446479916797-XLEJYD4NUS1ZB7L5VWAH/nylottery_lotto_fieldguide_photoshoot_110115_sicardi_0009_JIGSAW.jpg",
+      "src": "media/lottery-lotto/nylottery-lotto-fieldguide-photoshoot-110115-sicardi-0009-ji.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446479926931-R0EZFY9NRJXVKSISY360/nylottery_lotto_fieldguide_photoshoot_110115_sicardi_0006_FIRSTPAGE_STACKED.jpg",
+      "src": "media/lottery-lotto/nylottery-lotto-fieldguide-photoshoot-110115-sicardi-0006-fi.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446479962873-USBBSMYMOKOZ7G2XOBGZ/nylottery_lotto_fieldguide_photoshoot_110115_sicardi_0001_CHILDSTAR.jpg",
+      "src": "media/lottery-lotto/nylottery-lotto-fieldguide-photoshoot-110115-sicardi-0001-ch.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446479943129-E3XVOZI73DESMAHJ1ZAP/nylottery_lotto_fieldguide_photoshoot_110115_sicardi_0004_TABLE_OF_CONTENTS.jpg",
+      "src": "media/lottery-lotto/nylottery-lotto-fieldguide-photoshoot-110115-sicardi-0004-ta.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446479968965-Y0YRW0Q0ITK9DVJDMD8B/nylottery_lotto_fieldguide_photoshoot_110115_sicardi_0000_BATMAN.jpg",
+      "src": "media/lottery-lotto/nylottery-lotto-fieldguide-photoshoot-110115-sicardi-0000-ba.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446482525779-EY88M3RPI17Y4BPNV7SU/OOH_Bat.jpg",
+      "src": "media/lottery-lotto/ooh-bat.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446482526425-R62ICZXC5WXL72ANADG1/OOH_Wine.jpg",
+      "src": "media/lottery-lotto/ooh-wine.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1446482526146-0H0HH3DXH1NNB42WFJSV/OOH_Staples.jpg",
+      "src": "media/lottery-lotto/ooh-staples.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1447882853752-XQEDJ25TKYSMPSOH6UJB/OOH_Bath_Detail_1_1340_c.jpg",
+      "src": "media/lottery-lotto/ooh-bath-detail-1-1340-c.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1447882853798-HCOI2V6GETNBVB9MCTSP/OOH_Iguana_Detail_1_1340_c.jpg",
+      "src": "media/lottery-lotto/ooh-iguana-detail-1-1340-c.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1447882853842-O77JDBFJCIMSVIGRPPKW/OOH_House_Detail_1_1340_c.jpg",
+      "src": "media/lottery-lotto/ooh-house-detail-1-1340-c.jpg",
       "alt": ""
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1447882853926-HL0YL9YE0X3EQMTG1YPC/OOH_Bat_Detail_1_1340_c.jpg",
+      "src": "media/lottery-lotto/ooh-bat-detail-1-1340-c.jpg",
       "alt": ""
      }
     ]
@@ -884,7 +883,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/fded4a2d-980b-4fd1-8aba-f2a6ec6fde6b/VELV_FC_PR_KITCHEN_16x9_PR_BS_DLVRY_FOR%2BPR.jpg",
+      "src": "media/velveeta/velv-fc-pr-kitchen-16x9-pr-bs-dlvry-for-pr.jpg",
       "alt": ""
      }
     ],
@@ -894,7 +893,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/8ad3ee4b-49f8-44e0-8706-cd1a459ac375/VELV_FC_PR_BEDROOM_16x9_PR_BS_DLVRY_FOR%2BPR.jpg",
+      "src": "media/velveeta/velv-fc-pr-bedroom-16x9-pr-bs-dlvry-for-pr.jpg",
       "alt": ""
      }
     ],
@@ -904,7 +903,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/c4dfb1cd-98d5-4784-aede-0b922297b7e7/VELV_FC_PR_LIVINGROOM_16x9_PR_BS_DLVRY_FOR%2BPR.jpg",
+      "src": "media/velveeta/velv-fc-pr-livingroom-16x9-pr-bs-dlvry-for-pr.jpg",
       "alt": ""
      }
     ],
@@ -914,7 +913,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/9e5504b9-15c5-4a64-be8e-75692f006dca/VELV_FC_PR_BEDBOX_16x9_PR_BS_DLVRY_FOR%2BPR.jpg",
+      "src": "media/velveeta/velv-fc-pr-bedbox-16x9-pr-bs-dlvry-for-pr.jpg",
       "alt": ""
      }
     ],
@@ -924,7 +923,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/9e6603d9-dcae-4aa0-b71f-91b81518131b/OOH%2BMOCKUPS_0003_KITCHEN.jpg",
+      "src": "media/velveeta/ooh-mockups-0003-kitchen.jpg",
       "alt": ""
      }
     ],
@@ -934,7 +933,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/45ef7451-e5d6-4c8f-adb0-c29ff5b6f855/OOH%2BMOCKUPS_0003_KITCHEN.jpg",
+      "src": "media/velveeta/ooh-mockups-0003-kitchen-2.jpg",
       "alt": ""
      }
     ],
@@ -944,7 +943,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/e3486b2d-7eb9-4596-999c-3af9ef9471a6/OOH%2BMOCKUPS_0002_LIVING%2BROOM.jpg",
+      "src": "media/velveeta/ooh-mockups-0002-living-room.jpg",
       "alt": ""
      }
     ],
@@ -954,7 +953,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/90201841-4091-462a-bbfa-08df1f3eb8b1/MICROSITE%2BFRAMES.jpg",
+      "src": "media/velveeta/microsite-frames.jpg",
       "alt": ""
      }
     ],
@@ -979,7 +978,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/549f6bcc-24d1-4298-9c2b-64f1aea702dd/Vel_Polish_KV1_16x9_V2.jpg",
+      "src": "media/velveeta/vel-polish-kv1-16x9-v2.jpg",
       "alt": ""
      }
     ],
@@ -989,7 +988,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/3731851d-3f95-48db-9e34-7c8bd27fe498/16X9_FRESH%2BCRUDITE.jpg",
+      "src": "media/velveeta/16x9-fresh-crudite.jpg",
       "alt": ""
      }
     ],
@@ -999,7 +998,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/dc06d28a-6e0d-40c3-9da5-bd813daaa695/JLE_220504_D1_LaDolceVelveeta_YardGames-3.jpg",
+      "src": "media/velveeta/jle-220504-d1-ladolcevelveeta-yardgames-3.jpg",
       "alt": ""
      }
     ],
@@ -1009,7 +1008,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/92e24fa0-1005-424f-a5d5-c5b723d756dd/16X9_ANTE%2BUP.jpg",
+      "src": "media/velveeta/16x9-ante-up.jpg",
       "alt": ""
      }
     ],
@@ -1019,7 +1018,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/8fb0c0c3-235c-4e8f-9cd4-27e56ad57cfa/16X9_YARD%2BGAMES%2BCHEERS.jpg",
+      "src": "media/velveeta/16x9-yard-games-cheers.jpg",
       "alt": ""
      }
     ],
@@ -1035,7 +1034,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1b0d206f-7ef9-43f0-bb48-df960fbac66b/Vel_Polish_Pattern%2B%5BRecovered%5D-05.jpg",
+          "src": "media/velveeta/vel-polish-pattern-recovered-05.jpg",
           "alt": ""
          }
         ],
@@ -1045,7 +1044,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/3f3a96c3-dd76-4a45-b268-245f0657c703/Vel_Polish_Pattern%2B%5BRecovered%5D-06.jpg",
+          "src": "media/velveeta/vel-polish-pattern-recovered-06.jpg",
           "alt": ""
          }
         ],
@@ -1060,7 +1059,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/6de03f05-1ca6-4650-a96c-7146acd46f78/Vel_Polish_Pattern-FANCY%2B1.jpg",
+          "src": "media/velveeta/vel-polish-pattern-fancy-1.jpg",
           "alt": ""
          }
         ],
@@ -1070,7 +1069,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/76bdeeb0-4f47-4156-a163-a9042f693496/Vel_Polish_Pattern-MOTHERFORKER%2B1.jpg",
+          "src": "media/velveeta/vel-polish-pattern-motherforker-1.jpg",
           "alt": ""
          }
         ],
@@ -1084,7 +1083,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/83c6f3fb-3677-4ff5-8225-a1bff4e2456d/16X9_BUBBLE%2BBATH.jpg",
+      "src": "media/velveeta/16x9-bubble-bath.jpg",
       "alt": ""
      }
     ],
@@ -1126,7 +1125,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636994172-9FHQFSYMK0M30GCX1JCH/aca_animation_xray.gif",
+          "src": "media/coverage-coalition/aca-animation-xray.gif",
           "alt": ""
          }
         ],
@@ -1136,7 +1135,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636976624-RKUC9QYSPYCZ29MO3JVQ/aca_animation_dontdie.gif",
+          "src": "media/coverage-coalition/aca-animation-dontdie.gif",
           "alt": ""
          }
         ],
@@ -1157,7 +1156,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512488702753-779QEW4S93TTYTZJGREG/aca_animation_sign.gif",
+              "src": "media/coverage-coalition/aca-animation-sign.gif",
               "alt": ""
              }
             ],
@@ -1172,7 +1171,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636988282-IU3XTMXPEZJHPB8HKLTQ/aca_animation_leg.gif",
+              "src": "media/coverage-coalition/aca-animation-leg.gif",
               "alt": ""
              }
             ],
@@ -1192,7 +1191,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636901380-6GIEXQGW49QMZS67Y29E/aca_animation_bandaid.gif",
+              "src": "media/coverage-coalition/aca-animation-bandaid.gif",
               "alt": ""
              }
             ],
@@ -1207,7 +1206,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508637004677-C5RQ1PD4HZ2HE2OF07H2/aca_animation_steam.gif",
+              "src": "media/coverage-coalition/aca-animation-steam.gif",
               "alt": ""
              }
             ],
@@ -1236,7 +1235,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512489064943-AJHLEBMQAM3YVBFVCJPX/GetGood.gif",
+          "src": "media/coverage-coalition/getgood.gif",
           "alt": ""
          }
         ],
@@ -1251,7 +1250,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512489070442-NXC892F0INKR4BQMKI8Y/JC_Dont_Die.gif",
+          "src": "media/coverage-coalition/jc-dont-die.gif",
           "alt": ""
          }
         ],
@@ -1271,7 +1270,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512489079208-02HXE0KT47P7TCF7APTT/Peaceofmind.jpg",
+          "src": "media/coverage-coalition/peaceofmind.jpg",
           "alt": ""
          }
         ],
@@ -1286,7 +1285,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512489089413-BV0WU6S28GI82Y3IVM7G/TakeCare.jpg",
+          "src": "media/coverage-coalition/takecare.jpg",
           "alt": ""
          }
         ],
@@ -1306,7 +1305,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512489102240-Q9OGB9E13UB8IGUJTFLF/Zender_bluearm.jpg",
+          "src": "media/coverage-coalition/zender-bluearm.jpg",
           "alt": ""
          }
         ],
@@ -1321,7 +1320,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512489117584-Q0OSS173RGTPKQZRPJZK/image-asset.png",
+          "src": "media/coverage-coalition/image-asset.png",
           "alt": ""
          }
         ],
@@ -1350,7 +1349,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1512483285538-ZPJ4ZQK07JI4W5CRS9TP/CC_website_home_v23.png",
+      "src": "media/coverage-coalition/cc-website-home-v23.png",
       "alt": ""
      }
     ],
@@ -1437,7 +1436,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1571668824946-7FCNI3T70EZ0RJKLITNU/image-asset.png",
+      "src": "media/hbo/image-asset.png",
       "alt": ""
      }
     ],
@@ -1450,7 +1449,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1571668813905-MM4U0LQL9R5SUPVUB13U/image-asset.png",
+      "src": "media/hbo/image-asset-2.png",
       "alt": ""
      }
     ],
@@ -1463,7 +1462,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1571668798913-6GNMKTUKCTGQEVHFKG7L/image-asset.png",
+      "src": "media/hbo/image-asset-3.png",
       "alt": ""
      }
     ],
@@ -1535,7 +1534,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508790131260-3JEQ0DPTX21A9GETRS0E/Hinge_A_7Ave.png",
+      "src": "media/hinge/hinge-a-7ave.png",
       "alt": ""
      }
     ],
@@ -1545,7 +1544,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508790230718-7N6TVQZC9FBJUAK896OO/image-asset.jpeg",
+      "src": "media/hinge/image-asset.jpeg",
       "alt": ""
      }
     ],
@@ -1555,7 +1554,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508634700331-TLI0ILKF9P4JUH4C6Q9R/Hinge_BK-206_9N15St_Brooklyn_P_R2.jpg",
+      "src": "media/hinge/hinge-bk-206-9n15st-brooklyn-p-r2.jpg",
       "alt": ""
      }
     ],
@@ -1565,7 +1564,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508790163386-F3JGB35ZYQ19753FB341/Hinge_4.jpg",
+      "src": "media/hinge/hinge-4.jpg",
       "alt": ""
      }
     ],
@@ -1575,7 +1574,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508634696356-TP48RY2ZPX2STM0E35M2/Hinge_N14%2BBerry_NYSOBK215_9fthx19ftw+2_P_R3.jpg",
+      "src": "media/hinge/hinge-n14-berry-nysobk215-9fthx19ftw-2-p-r3.jpg",
       "alt": ""
      }
     ],
@@ -1585,7 +1584,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508790196719-OFKT3DL8KE9WI5SU8I9B/Hinge_1.jpg",
+      "src": "media/hinge/hinge-1.jpg",
       "alt": ""
      }
     ],
@@ -1595,7 +1594,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508634721281-S4XMJA2MPMBCNS10V8BV/Hinge_PhoneBooth_37x77_PukaShellUpdate_RF.jpg",
+      "src": "media/hinge/hinge-phonebooth-37x77-pukashellupdate-rf.jpg",
       "alt": ""
      }
     ],
@@ -1611,7 +1610,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508634730406-6JYRXETNVW6TODWFSZPW/Hinge_PhoneBooth_50x26_FerryUpdate_RF.jpg",
+          "src": "media/hinge/hinge-phonebooth-50x26-ferryupdate-rf.jpg",
           "alt": ""
          }
         ],
@@ -1626,7 +1625,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508634733221-609G477387UE46Z531G1/Hinge_WildPosting_48wx72h_P_R4d2.jpg",
+          "src": "media/hinge/hinge-wildposting-48wx72h-p-r4d2.jpg",
           "alt": ""
          }
         ],
@@ -1640,7 +1639,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508634740910-7PL1XRIK53CT6JXH4ABH/Hinge_WildPosting_48wx72h_P_R32.jpg",
+      "src": "media/hinge/hinge-wildposting-48wx72h-p-r32.jpg",
       "alt": ""
      }
     ],
@@ -1655,103 +1654,103 @@ window.PROJECT_PAGES = [
     "type": "gallery",
     "images": [
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636130337-Y5QQ7EKOBB7KBIIFWUAY/1_Page_01.jpg",
+      "src": "media/hinge/1-page-01.jpg",
       "alt": "1_Page_01.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636130443-C09JY9LL3DMZ037TSMCB/1_Page_03.jpg",
+      "src": "media/hinge/1-page-03.jpg",
       "alt": "1_Page_03.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636143173-9PEXGHGCFLMC08Q7XOQU/1_Page_04.jpg",
+      "src": "media/hinge/1-page-04.jpg",
       "alt": "1_Page_04.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636143585-QS957BZX103KYXKGGHJH/1_Page_05.jpg",
+      "src": "media/hinge/1-page-05.jpg",
       "alt": "1_Page_05.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636148795-ZO8OSLGTDDVJY9OVG1WK/1_Page_06.jpg",
+      "src": "media/hinge/1-page-06.jpg",
       "alt": "1_Page_06.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636149819-HGLSDOG7XPM36N76K5SG/1_Page_07.jpg",
+      "src": "media/hinge/1-page-07.jpg",
       "alt": "1_Page_07.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636149343-67FDH9CONDTCRDUH9PTX/1_Page_08.jpg",
+      "src": "media/hinge/1-page-08.jpg",
       "alt": "1_Page_08.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636160830-9GCJTY8ITL09FKENN047/1_Page_09.jpg",
+      "src": "media/hinge/1-page-09.jpg",
       "alt": "1_Page_09.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636160613-899LYF694VRGBEIVG8ZI/1_Page_10.jpg",
+      "src": "media/hinge/1-page-10.jpg",
       "alt": "1_Page_10.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636169506-38VFLRWOI3X5VOX2NP3D/1_Page_11.jpg",
+      "src": "media/hinge/1-page-11.jpg",
       "alt": "1_Page_11.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636169244-PQ4PG451LTCIZBY6UTXX/1_Page_12.jpg",
+      "src": "media/hinge/1-page-12.jpg",
       "alt": "1_Page_12.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636169973-XW1TRKZ9G9X0BAN2D4QN/1_Page_13.jpg",
+      "src": "media/hinge/1-page-13.jpg",
       "alt": "1_Page_13.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636202790-BFUEE72EMKEQK7BOM4XS/1_Page_14.jpg",
+      "src": "media/hinge/1-page-14.jpg",
       "alt": "1_Page_14.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636202212-9FKOQ1TKTWORCOUX949U/1_Page_15.jpg",
+      "src": "media/hinge/1-page-15.jpg",
       "alt": "1_Page_15.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636202586-CQUS38GMFOVBYI3HO26V/1_Page_16.jpg",
+      "src": "media/hinge/1-page-16.jpg",
       "alt": "1_Page_16.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636216249-DNKLH5ZDGHW7LOWEC6JH/1_Page_17.jpg",
+      "src": "media/hinge/1-page-17.jpg",
       "alt": "1_Page_17.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636213411-D78TMSW6F6LX0CR1SC9J/1_Page_18.jpg",
+      "src": "media/hinge/1-page-18.jpg",
       "alt": "1_Page_18.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636213964-E4ZSMUQDVKXKO2AVXXJI/1_Page_19.jpg",
+      "src": "media/hinge/1-page-19.jpg",
       "alt": "1_Page_19.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636228145-E03SN9K9WQ5NUCF21CVW/1_Page_20.jpg",
+      "src": "media/hinge/1-page-20.jpg",
       "alt": "1_Page_20.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636228945-NUIE6FSJACVAKFXIFE3I/1_Page_21.jpg",
+      "src": "media/hinge/1-page-21.jpg",
       "alt": "1_Page_21.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636228936-SHHCLYIKFFFJVQUY45AS/1_Page_22.jpg",
+      "src": "media/hinge/1-page-22.jpg",
       "alt": "1_Page_22.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636237936-044L71K37OKQIMEAIW08/1_Page_23.jpg",
+      "src": "media/hinge/1-page-23.jpg",
       "alt": "1_Page_23.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636237387-CUBWABG1QTJ7K60ES8VB/1_Page_24.jpg",
+      "src": "media/hinge/1-page-24.jpg",
       "alt": "1_Page_24.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636237767-E7RRALPP2Y6RBQVQAR1J/1_Page_25.jpg",
+      "src": "media/hinge/1-page-25.jpg",
       "alt": "1_Page_25.jpg"
      },
      {
-      "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1508636247641-CPCJQVCAUVZWDDSB9QGY/1_Page_28.jpg",
+      "src": "media/hinge/1-page-28.jpg",
       "alt": "1_Page_28.jpg"
      }
     ]

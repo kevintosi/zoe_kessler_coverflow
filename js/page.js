@@ -18,7 +18,9 @@
 
   const content = document.getElementById('content');
   const $ = id => document.getElementById(id);
-  const img = (src, w = 1500) => src.includes('?') ? src : `${src}?format=${w}w`;
+  // Squarespace URLs take a ?format=<w>w size; local media/ files are served as-is
+  const img = (src, w = 1500) =>
+    /squarespace-cdn\.com/.test(src) && !src.includes('?') ? `${src}?format=${w}w` : src;
 
   function el(tag, cls, html) {
     const e = document.createElement(tag);
@@ -36,11 +38,12 @@
         const wrap = el('div', 'video' + (ratio < 1 ? ' tall' : ''));
         const box = el('div', 'media');
         box.style.aspectRatio = ratio;
-        if (item.hls) {
+        if (item.hls || /\.mp4($|\?)/i.test(item.src)) {
           const v = document.createElement('video');
           v.controls = true; v.playsInline = true; v.preload = 'metadata';
+          if (!item.hls) v.src = item.src;   // local MP4 in media/
           // hls.js first (Chrome can claim native HLS "maybe" and then fail); native for iPhone Safari
-          if (window.Hls && Hls.isSupported()) { const h = new Hls(); h.loadSource(item.src); h.attachMedia(v); }
+          else if (window.Hls && Hls.isSupported()) { const h = new Hls(); h.loadSource(item.src); h.attachMedia(v); }
           else v.src = item.src;
           box.appendChild(v);
         } else {

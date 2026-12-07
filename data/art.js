@@ -7,99 +7,99 @@ window.ART_PAGE = {
    "type": "gallery",
    "images": [
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1589833140258-G79A0W4LZ3AUDT0VYV2Q/paintingBlaise.jpg",
+     "src": "media/art/paintingblaise.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1589833242636-YC7BN1NQUTZDORKU3CV2/painting3.jpg",
+     "src": "media/art/painting3.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1589833090337-4CSXBBG5EOZEHGP06ZVZ/painting5.jpg",
+     "src": "media/art/painting5.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1589833054972-RGYSIO69Z5A1EM7ZZPAF/painting2.jpg",
+     "src": "media/art/painting2.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1554326815015-AAPUWQRQT3KSFOVZQFNZ/8062A604-DBF7-43B8-8BB7-B637765E5B8D.JPG",
+     "src": "media/art/8062a604-dbf7-43b8-8bb7-b637765e5b8d.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1554326789803-XCUFQ9TC869NTQD8KHPG/IMG_0692.jpg",
+     "src": "media/art/img-0692.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1495132660161-SQFTJHT2OAEWD5YNQSJS/FullSizeRender+4.jpg",
+     "src": "media/art/fullsizerender-4.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1495064962150-4X61IVPUCFFN9O524PSZ/FullSizeRender+3.jpg",
+     "src": "media/art/fullsizerender-3.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1589833337811-QXNE1SLVHML92ST68HS3/painting4.jpg",
+     "src": "media/art/painting4.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463786444-TUOK7RKP766XY1A3ZZ7P/DSC_0086.jpg",
+     "src": "media/art/dsc-0086.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463795009-2YMXZ2W5OAB6EGV4QCLM/DSC_0137.JPG",
+     "src": "media/art/dsc-0137.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463786273-CDO4PILR4ZK86AF9AW6E/DSC_0085.jpg",
+     "src": "media/art/dsc-0085.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463794972-ERW6ITB9LMIU0QMAXUSI/DSC_0138.JPG",
+     "src": "media/art/dsc-0138.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285454901-6K33U0GN689BISUT1EKH/1.jpg",
+     "src": "media/art/1.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427419251390-29GTEZXNPVSDN6EA39LB/Zoe_KEssler5.jpg",
+     "src": "media/art/zoe-kessler5.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285460296-RX3U320NT1P5HQNCXOOM/2a.JPG",
+     "src": "media/art/2a.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285459666-XEQ3RYQ20FW4IKKL1K03/2b.JPG",
+     "src": "media/art/2b.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285466985-S6T5OZ0ND3S1S8HI8X8A/3.JPG",
+     "src": "media/art/3.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285461585-JJQO4ZYIDG67EVUB79WF/3b.JPG",
+     "src": "media/art/3b.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285462553-9MFONMRI3WINPXZ23PYL/4.JPG",
+     "src": "media/art/4.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427285463576-Z1P20PT4Y15M7TFIGOWA/4b.JPG",
+     "src": "media/art/4b.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463801425-8KNNRX8ER7F7WCMBZRIR/IMG_0767.jpg",
+     "src": "media/art/img-0767.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463801271-20FJNZSB21500SU4GX90/IMG_0720.jpg",
+     "src": "media/art/img-0720.jpg",
      "alt": ""
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5418ab50e4b06e634ce0a908/1427463801209-R1ZM1S262T0PQS8FHGLZ/IMG_0721.jpg",
+     "src": "media/art/img-0721.jpg",
      "alt": ""
     }
    ]
