@@ -77,8 +77,10 @@ class PageParser(HTMLParser):
             if tag in TEXT_TAGS:
                 if tag == 'a' and a.get('href'):
                     href = a['href']
-                    if href.startswith('/') and not href.startswith('//'):
-                        href = 'https://zoe-kessler.com' + href   # e.g. the resume PDF
+                    # Files under /s/ (e.g. the resume PDF) are copied into this repo, so keep
+                    # them relative; other site-relative links go to the Squarespace site.
+                    if href.startswith('/') and not href.startswith('//') and not href.startswith('/s/'):
+                        href = 'https://zoe-kessler.com' + href
                     href = html.escape(href, quote=True)
                     self.text.append(f'<a href="{href}" target="_blank" rel="noopener">')
                 else:

@@ -50,7 +50,7 @@ window.ABOUT_PAGE = {
   },
   {
    "type": "text",
-   "html": "<p>Phone: 646-209-7770  </p><p>Email: ZoeDKessler@gmail.com</p><p><a href=\"https://zoe-kessler.com/s/ZKESSLER_RESUME_Feb2026.pdf\" target=\"_blank\" rel=\"noopener\"><em>RESUME DOWNLOAD</em></a></p>",
+   "html": "<p>Phone: 646-209-7770  </p><p>Email: ZoeDKessler@gmail.com</p><p><a href=\"/s/ZKESSLER_RESUME_Feb2026.pdf\" target=\"_blank\" rel=\"noopener\"><em>RESUME DOWNLOAD</em></a></p>",
    "center": false
   },
   {
