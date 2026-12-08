@@ -21,13 +21,13 @@ a { color: var(--fg); }
 /* ---------- header (matches the cover flow page) ---------- */
 header {
   position: sticky; top: 0; z-index: 10;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 28px clamp(16px, 4vw, 48px);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;  /* name centred, links under it */
+  padding: 26px clamp(16px, 4vw, 48px) 20px;
   background: linear-gradient(#000 60%, rgba(0,0,0,0));
 }
 header a { color: var(--fg); text-decoration: none; }
 .name { font-weight: 700; font-size: 20px; letter-spacing: .02em; }
-nav { display: flex; gap: 24px; font-size: 14px; }
+nav { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 14px; }  /* links stacked under the name */
 nav a { opacity: .7; transition: opacity .2s; }
 nav a:hover, nav a[aria-current="page"] { opacity: 1; }
 
@@ -136,9 +136,8 @@ hr { border: 0; border-top: 1px solid var(--line); max-width: var(--read) !impor
   .row > .col { grid-column: auto; }
   .pager { grid-template-columns: 1fr 1fr; }
   .pager .all { grid-column: 1 / -1; grid-row: 2; text-align: center; }
-  nav { gap: 16px; }
 }
 @media (max-width: 480px) {
-  nav { gap: 14px; font-size: 13px; }
+  nav { font-size: 13px; }
   .name { font-size: 18px; }
 }
