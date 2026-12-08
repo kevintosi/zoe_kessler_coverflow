@@ -3,7 +3,7 @@
   --bg: #000;
   --fg: #f2f2f2;
   --muted: #8a8a8a;
-  --card: min(48vw, 78vh, 640px); /* width of the centre cover */
+  --card: min(62vw, 84vh, 920px); /* width of the centre cover */
   --r: 1.7778;                    /* width ÷ height: 1.7778 = 16:9, 1 = square, 1.3333 = 4:3 */
   --card-h: calc(var(--card) / var(--r));
 }
