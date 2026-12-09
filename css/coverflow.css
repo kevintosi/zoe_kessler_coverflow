@@ -194,21 +194,63 @@ nav a[aria-current="page"] { opacity: 1; }
 body.grid-open .grid-view { opacity: 1; visibility: visible; transition: opacity .3s; }
 body.grid-open { overflow: auto; }
 .grid {
-  display: grid; gap: clamp(20px, 3vw, 36px) clamp(16px, 2vw, 28px);
+  display: grid; gap: clamp(8px, 1.5vw, 20px) clamp(20px, 2.6vw, 40px);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   max-width: 1400px; margin: 0 auto;
 }
-.tile { color: var(--fg); text-decoration: none; display: block; }
+@media (hover: hover) {
+  /* hovering one project quietly dims the rest */
+  .grid:hover .tile:not(:hover) { opacity: .4; }
+}
+.tile {
+  color: var(--fg); text-decoration: none; display: block; text-align: center;
+  perspective: 900px; outline: none;
+  transition: opacity .35s ease;
+}
+/* the card tilts toward the cursor (js sets --rx / --ry) and lifts a little */
+.tile .card {
+  display: block; transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(var(--lift, 0px));
+  transition: transform .5s cubic-bezier(.2,.8,.2,1);
+}
+.tile:hover .card, .tile:focus-visible .card { --lift: 24px; transition-duration: .15s; }
 .tile .thumb {
   display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #111;
+  box-shadow: 0 24px 50px rgba(0,0,0,.5);
 }
 .tile .thumb img, .tile .thumb video {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-  transition: transform .5s ease;
+  transition: transform .6s ease;
 }
-.tile:hover .thumb img, .tile:hover .thumb video, .tile:focus-visible .thumb img { transform: scale(1.04); }
-.tile .t { display: block; margin-top: 12px; font-weight: 600; font-size: 15px; }
-.tile:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; }
+.tile:hover .thumb img, .tile:hover .thumb video { transform: scale(1.05); }
+.tile:focus-visible .thumb { outline: 2px solid var(--fg); outline-offset: 4px; }
+/* reflection on the floor, same as the cover flow (live in Chrome/Safari) */
+@supports (-webkit-box-reflect: below) {
+  .tile .thumb { -webkit-box-reflect: below 4px linear-gradient(transparent 62%, rgba(0,0,0,.32)); }
+  .tile .reflect { display: none; }
+}
+.tile .reflect {
+  display: block; position: relative; aspect-ratio: 16 / 9; margin-top: 4px; margin-bottom: -56.25%;
+  transform: scaleY(-1); opacity: .32; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 38%);
+          mask-image: linear-gradient(to top, #000 0%, transparent 38%);
+}
+.tile .reflect img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* number + title sit centred on the fading reflection */
+.tile .meta { display: block; position: relative; margin-top: 15%; padding-bottom: 6px; }
+.tile .n { display: block; font-size: 11px; letter-spacing: .14em; color: var(--muted); }
+.tile .t {
+  display: block; margin-top: 4px; font-weight: 600; font-size: clamp(15px, 1.2vw, 17px); letter-spacing: .01em;
+  transition: letter-spacing .4s ease;
+}
+.tile:hover .t { letter-spacing: .04em; }
+/* opening the grid: projects rise in one after another */
+@keyframes tile-in { from { opacity: 0; transform: translateY(28px) scale(.97); } }
+body.grid-open .tile { animation: tile-in .7s cubic-bezier(.2,.8,.2,1) backwards; animation-delay: calc(var(--i, 0) * 45ms + 80ms); }
+@media (prefers-reduced-motion: reduce) {
+  body.grid-open .tile { animation: none; }
+  .tile .card { transform: none !important; }
+}
 body.grid-open header { background: linear-gradient(#000 75%, rgba(0,0,0,0)); }
 @media (max-width: 640px) {
   /* phones: the slider is full width, so the button sits centred above it */

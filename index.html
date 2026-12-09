@@ -97,8 +97,21 @@ projects.forEach((p, i) => {
   const a = document.createElement('a');
   a.className = 'tile';
   a.href = p.href;
-  a.innerHTML = `<span class="thumb"><img src="${p.img}" alt="" loading="lazy"></span><span class="t"></span>`;
+  a.style.setProperty('--i', i);
+  a.innerHTML =
+    `<span class="card"><span class="thumb"><img src="${p.img}" alt="" loading="lazy"></span></span>` +
+    `<span class="reflect"><img src="${p.img}" alt="" loading="lazy"></span>` +
+    `<span class="meta"><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="t"></span></span>`;
   a.querySelector('.t').textContent = p.title;
+  const card = a.querySelector('.card');
+  // tilt toward the cursor
+  a.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    card.style.setProperty('--ry', (x * 14).toFixed(2) + 'deg');
+    card.style.setProperty('--rx', (-y * 10).toFixed(2) + 'deg');
+  });
+  a.addEventListener('mouseleave', () => { card.style.removeProperty('--rx'); card.style.removeProperty('--ry'); });
   // moving covers play on hover, like the cover flow
   if (p.video) {
     const thumb = a.querySelector('.thumb');
