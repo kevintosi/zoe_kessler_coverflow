@@ -129,3 +129,4 @@
 .timeline .step:first-of-type::before { background: var(--fg); }   /* most recent role */
 .timeline .step + .mgr { margin-top: 10px !important; }
 .when { margin-left: 8px; font-size: 13px; color: var(--muted); letter-spacing: .03em; white-space: nowrap; }
+.clients .with { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
