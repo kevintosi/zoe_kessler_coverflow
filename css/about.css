@@ -116,3 +116,16 @@
   color: var(--fg); font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; font-weight: 600; letter-spacing: -.005em;
 }
 @media (max-width: 860px) { .intro-line { max-width: none; } }
+
+/* one company, several roles: the roles hang off a thin line like a promotion path */
+.timeline .step {
+  position: relative; margin-top: 12px; padding-left: 18px;
+  border-left: 1px solid #333;
+}
+.timeline .step::before {
+  content: ""; position: absolute; left: -4px; top: 9px;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--muted);
+}
+.timeline .step:first-of-type::before { background: var(--fg); }   /* most recent role */
+.timeline .step + .mgr { margin-top: 10px !important; }
+.when { margin-left: 8px; font-size: 13px; color: var(--muted); letter-spacing: .03em; white-space: nowrap; }
