@@ -1297,17 +1297,29 @@ window.PROJECT_PAGES = [
  },
  {
   "slug": "discover-turtle",
-  "title": "Discover: Turtle",
+  "title": "Discover",
   "content": [
    {
     "type": "text",
-    "html": "<p>2021</p>",
-    "center": true
+    "center": true,
+    "html": "<h1>DISCOVER. SOMETHING BRIGHTER.</h1><p>The year is 2020. There’s a global pandemic and an economic crisis. A brave, iconic financial brand emerges and asks for breakthrough work. It took a grueling 8 months, but we finally got a TV campaign out that felt fresh and fun, particularly for the category—urging everyone to look on the bright side of things and manifest some positivity, just like they do at D I S C ☀️V E R.</p>"
    },
    {
     "type": "video",
     "src": "https://player.vimeo.com/video/507250965",
-    "ratio": 1.7778
+    "ratio": 1.7778,
+    "caption": "Turtle :30"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/507233643",
+    "ratio": 1.7778,
+    "caption": "Choo Choo :30"
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>AGENCY: Grey NY</p><p>CCO: Justine Armour · ECD: <a href=\"http://www.joemongognia.com/work\" target=\"_blank\" rel=\"noopener\">Joe Mongognia</a></p><p>CDs: Me and <a href=\"http://www.hopenardini.com/\" target=\"_blank\" rel=\"noopener\">Hope Nardini</a> · ACDs: <a href=\"https://www.nickmarchese.tv/\" target=\"_blank\" rel=\"noopener\">Nick Marchese</a> &amp; <a href=\"https://www.jessbass.com/\" target=\"_blank\" rel=\"noopener\">Jess Bass</a></p><p>Director: <a href=\"https://traktor.com/commercials/\" target=\"_blank\" rel=\"noopener\">TRAKTOR</a></p><p>Editors: <a href=\"http://mackcut.com/works/editors/nick_divers\" target=\"_blank\" rel=\"noopener\">Nick Divers</a> and <a href=\"http://mackcut.com/works/editors/mike_leuis\" target=\"_blank\" rel=\"noopener\">Mike Leuis</a> @ Mackcut</p><p>Color: <a href=\"https://www.company3.com/artists/tim-masick/\" target=\"_blank\" rel=\"noopener\">Tim Masick</a></p>"
    }
   ]
  },
@@ -1318,7 +1330,7 @@ window.PROJECT_PAGES = [
    {
     "type": "text",
     "center": true,
-    "html": "<h1>LITTLE CAESARS: 5 MEAT FEAST</h1><p>The Little Caesars Five Meat Feast is a pizza with mountainous amounts of ham, beef, bacon, sausage and pepperoni.</p><p>AGENCY: Barton F Graf · 2019</p><p>CD PARTNER: Kasia Canning</p><p>CREATIVES: Lucas Tristao, Mike Lomanto</p>"
+    "html": "<h1>LITTLE CAESARS: 5 MEAT FEAST</h1><p>The Little Caesars Five Meat Feast is a pizza with mountainous amounts of ham, beef, bacon, sausage and pepperoni.</p>"
    },
    {
     "type": "video",
@@ -1333,18 +1345,28 @@ window.PROJECT_PAGES = [
     "caption": "Drummer"
    },
    {
+    "type": "text",
+    "center": true,
+    "html": "<p>AGENCY: Barton F Graf · 2019</p><p>CD PARTNER: Kasia Canning</p><p>CREATIVES: Lucas Tristao, Mike Lomanto</p>"
+   },
+   {
     "type": "hr"
    },
    {
     "type": "text",
     "center": true,
-    "html": "<h1>LITTLE CAESARS: EXTRA MOST BESTEST</h1><p>AGENCY: Barton F Graf · 2017</p><p>CDs: Matt Moore, Jonathan Vingiano</p><p>Writing Partner: Molly Wilkof</p><p><a href=\"https://www.adweek.com/agencyspy/barton-f-graf-does-that-creepy-kid-thing-they-do-in-latest-little-caesars-campaign/136983\" target=\"_blank\" rel=\"noopener\"><strong><em>Adweek</em></strong>: Barton F Graf Does That Creepy Kid Thing They Do in Latest Little Caesars Campaign</a></p>"
+    "html": "<h1>LITTLE CAESARS: EXTRA MOST BESTEST</h1><p><a href=\"https://www.adweek.com/agencyspy/barton-f-graf-does-that-creepy-kid-thing-they-do-in-latest-little-caesars-campaign/136983\" target=\"_blank\" rel=\"noopener\"><strong><em>Adweek</em></strong>: Barton F Graf Does That Creepy Kid Thing They Do in Latest Little Caesars Campaign</a></p>"
    },
    {
     "type": "video",
     "src": "https://player.vimeo.com/video/225133825",
     "ratio": 1.7778,
     "caption": "Extra Most Bestest Pizza: Secret Message"
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>AGENCY: Barton F Graf · 2017</p><p>CDs: Matt Moore, Jonathan Vingiano</p><p>Writing Partner: Molly Wilkof</p>"
    }
   ]
  },
@@ -1354,7 +1376,7 @@ window.PROJECT_PAGES = [
   "content": [
    {
     "type": "text",
-    "html": "<p>2019</p><p>CD PARTNER: Kasia Canning</p><p>CREATIVES: Sara Carr / Jesse Brown / Judy Tannery / Owen Weeks</p>",
+    "html": "<p>2019</p>",
     "center": true
    },
    {
@@ -1374,6 +1396,11 @@ window.PROJECT_PAGES = [
     "src": "https://player.vimeo.com/video/347753403",
     "ratio": 1.7778,
     "caption": "School Play"
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>CD PARTNER: Kasia Canning</p><p>CREATIVES: Sara Carr / Jesse Brown / Judy Tannery / Owen Weeks</p>"
    }
   ]
  },
