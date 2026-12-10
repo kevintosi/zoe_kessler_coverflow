@@ -36,8 +36,10 @@ function coverFlow({ items, fit = false, open, paused = () => false, start = 0 }
     const face = p.video
       ? `<video src="${p.video}" poster="${p.img}" muted loop playsinline preload="${eager ? 'auto' : 'metadata'}" draggable="false"></video>`
       : `<img src="${p.img}" alt="" loading="${eager ? 'eager' : 'lazy'}" draggable="false">`;
+    // overlay: optional HTML laid over the picture (e.g. the name on the homepage reel)
+    const overlay = p.overlay ? `<div class="overlay">${p.overlay}</div>` : '';
     a.innerHTML =
-      `<div class="face">${face}</div>` +
+      `<div class="face">${face}${overlay}</div>` +
       `<div class="reflect"><img src="${p.img}" alt="" loading="lazy" draggable="false"></div>` +
       `<div class="shade"></div>`;
     // fit: size the face to the picture's own shape once it's known
@@ -106,8 +108,14 @@ function coverFlow({ items, fit = false, open, paused = () => false, start = 0 }
     const idx = current();
     if (idx !== lastIdx) {
       lastIdx = idx;
-      if (items[idx].title) titleEl.textContent = items[idx].title;
-      countEl.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(N).padStart(2, '0')}`;
+      // bare: no title or number under this cover (the homepage reel); others are numbered without it
+      const it = items[idx];
+      if (it.bare) { titleEl.textContent = ''; countEl.textContent = ''; }
+      else {
+        if (it.title) titleEl.textContent = it.title;
+        const n = items.slice(0, idx).filter(x => !x.bare).length + 1, total = items.filter(x => !x.bare).length;
+        countEl.textContent = `${String(n).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+      }
       scrub.value = idx;
       covers.forEach((c, j) => c.tabIndex = j === idx ? 0 : -1);
     }

@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css">
+<link rel="stylesheet" href="css/coverflow.css?v=20261210d">
 </head>
 <body>
 
@@ -53,7 +53,12 @@
 
 <button class="view-toggle" id="viewToggle" aria-pressed="false"></button>
 
-<script src="js/coverflow.js"></script>
+<div class="reel-view" id="reelView" hidden aria-label="Reel">
+  <video id="reelVideo" src="media/covers/reel.mp4?v=2" poster="media/covers/reel.jpg?v=2" muted loop playsinline controls preload="none"></video>
+  <button class="reel-close" aria-label="Close the reel">&times;</button>
+</div>
+
+<script src="js/coverflow.js?v=20261210d"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -92,16 +97,47 @@ const projects = [
   };
 });
 
+// The reel leads the cover flow: a quick-cut edit of all the work with the name on top
+// (cut list: tools/reel.txt; rebuild with tools/make_reel.swift). It is not in the grid.
+const reel = {
+  title: 'The Reel', slug: 'reel', reel: true, bare: true,
+  video: 'media/covers/reel.mp4?v=2', img: 'media/covers/reel.jpg?v=2',
+  overlay: '<span class="reel-name">Zoe Kessler</span>' +
+           '<span class="reel-role">Executive Creative Director</span>',
+};
+const flowItems = [reel, ...projects];
+
 // Coming back from a project page (index.html#slug) re-centres that project;
-// a plain visit starts at project 1.
-const startAt = Math.max(0, projects.findIndex(p => p.slug === decodeURIComponent(location.hash.slice(1))));
-const flow = coverFlow({ items: projects, start: startAt, paused: () => document.body.classList.contains('grid-open') });
+// a plain visit lands on the reel.
+const startAt = Math.max(0, flowItems.findIndex(p => p.slug === decodeURIComponent(location.hash.slice(1))));
+const flow = coverFlow({
+  items: flowItems, start: startAt,
+  paused: () => document.body.classList.contains('grid-open') || document.body.classList.contains('reel-open'),
+  open: i => flowItems[i].reel ? openReel() : (location.href = flowItems[i].href),
+});
 
 // About and art pages link back to this spot in the cover flow
 ['aboutLink', 'artLink'].forEach(id => document.getElementById(id).addEventListener('click', e => {
   const a = e.currentTarget;
-  a.href = a.getAttribute('href').split('#')[0] + '#' + projects[flow.centre()].slug;
+  a.href = a.getAttribute('href').split('#')[0] + '#' + flowItems[flow.centre()].slug;
 }));
+
+/* ---------- full-screen reel (click the reel cover) ---------- */
+const reelView = document.getElementById('reelView');
+const reelVideo = document.getElementById('reelVideo');
+function openReel() {
+  document.body.classList.add('reel-open');
+  reelView.hidden = false;
+  reelVideo.currentTime = 0;
+  reelVideo.play().catch(() => {});
+}
+function closeReel() {
+  document.body.classList.remove('reel-open');
+  reelView.hidden = true;
+  reelVideo.pause();
+}
+reelView.addEventListener('click', e => { if (e.target !== reelVideo) closeReel(); });
+window.addEventListener('keydown', e => { if (e.key === 'Escape' && !reelView.hidden) closeReel(); });
 
 /* ---------- "All projects" grid (button at the bottom right) ---------- */
 const gridEl = document.getElementById('grid');

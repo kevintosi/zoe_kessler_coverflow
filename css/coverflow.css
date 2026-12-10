@@ -257,3 +257,31 @@ body.grid-open header { background: linear-gradient(#000 75%, rgba(0,0,0,0)); }
   .view-toggle { right: 50%; transform: translateX(50%); bottom: 64px; }
   body.grid-open .view-toggle { bottom: 22px; }
 }
+
+/* ---------- homepage reel: name over the first cover, full-screen player ---------- */
+.cover .overlay {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center; pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,.62), rgba(0,0,0,.32) 75%);
+  color: #fff;
+}
+.reel-name {
+  font-weight: 700; text-transform: uppercase; letter-spacing: .16em;
+  font-size: max(26px, calc(var(--card) * .085)); line-height: 1; padding-left: .16em;
+  text-shadow: 0 2px 24px rgba(0,0,0,.6);
+}
+.reel-role {
+  margin-top: calc(var(--card) * .018); font-size: max(11px, calc(var(--card) * .028));
+  letter-spacing: .08em; opacity: .9; text-shadow: 0 1px 12px rgba(0,0,0,.7);
+}
+
+.reel-view {
+  position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.94);
+  display: grid; place-items: center; padding: clamp(16px, 4vw, 56px);
+}
+.reel-view[hidden] { display: none; }
+.reel-view video { width: min(100%, calc((100vh - 112px) * 16 / 9)); aspect-ratio: 16 / 9; background: #000; }
+.reel-close {
+  position: absolute; top: 14px; right: 18px; width: 44px; height: 44px;
+  font-size: 34px; line-height: 1; color: #fff; background: none; border: 0; cursor: pointer;
+}

@@ -72,3 +72,14 @@ Each page is `{ slug, title, content: [...] }`; blocks:
   `.jpg` poster of the same name; an `.mp4` in an image block plays as a silent loop.
 - Link preview card `media/share.jpg` and the icons (`favicon.svg`, `favicon-32.png`,
   `apple-touch-icon.png`) come from `swift tools/make_share_images.swift`.
+- Every `css/`, `js/` and `data/` link in the pages carries `?v=YYYYMMDD`. Bump it (all
+  pages, same value) whenever those files change before publishing, so visitors' browsers
+  fetch the new version instead of an old saved copy.
+
+## Homepage reel
+- The first cover is a quick-cut reel (`media/covers/reel.mp4` + `reel.jpg` poster) with the
+  name laid over it; clicking it plays the reel full screen. It's not in the grid.
+- Edit the cut list `tools/reel.txt` (one shot per line), then rebuild with
+  `swift tools/make_reel.swift tools/reel.txt media/covers/reel.mp4`.
+- Owner's rule for the reel: video only; the Hinge out-of-home stills are the one exception.
+  No title or number shows under it (`bare: true`), and projects count 01–16 without it.
