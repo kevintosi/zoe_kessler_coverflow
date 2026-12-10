@@ -20,7 +20,10 @@ language and show them in the preview before calling something done.
 - Header on every page: name centred in caps, links stacked under it.
 - `project.html?p=<slug>` — one template for every project page, filled by
   `js/page.js` from `data/projects.js` (`window.PROJECT_PAGES`, order = prev/next).
-- `about.html` → `data/about.js`, same renderer.
+- `about.html` — hand-written layout (styles in `css/about.css`): photo booth
+  strip pinned left on desktop, close-up leads on phones; sections for current
+  role + contact, recognition, career timeline, loves/hates, press. Edit text
+  there directly. `data/about.js` and the old `zk-headshots*.jpg` are unused.
 - `css/page.css` — shared style for project and About pages (colors are CSS vars
   at the top). Keep it in step with `css/coverflow.css` (header, colors, font).
 - No Instagram link anywhere: the owner doesn't want it published.

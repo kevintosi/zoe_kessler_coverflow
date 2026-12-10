@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/about.css">
 </head>
 <body data-page="about">
 
@@ -20,17 +21,109 @@
   </nav>
 </header>
 
-<section class="intro">
-  <h1 id="title">About</h1>
-</section>
+<!-- About is written by hand here (no longer built from data/about.js).
+     Left: the photo booth strip stays pinned while the right side scrolls. -->
+<div class="about-page">
 
-<main class="flow about" id="content"></main>
+  <aside class="strip">
+    <img src="media/about/photobooth-strip.webp" alt="Photo booth strip of Zoe Kessler, four frames">
+  </aside>
 
-<div class="foot-space"></div>
+  <main class="about-main">
 
-<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer"><img alt=""></div>
+    <!-- 1. who / what / how to reach -->
+    <section class="hero">
+      <img class="hero-photo" src="media/about/photobooth-frame.jpg" alt="Photo booth portrait of Zoe Kessler">
+      <p class="label">Where I currently make things</p>
+      <h1 class="role"><span class="line">Freelance Executive Creative Director</span><span class="line">Creative Leader</span><span class="line">Writer &amp; Art Director</span></h1>
+      <p class="since">2026 – now</p>
+      <p class="clients">Droga5, Mojo Supermarket, Meta, Bolded, A24, Mercedes, HBO, 72&amp;Sunny</p>
+      <div class="contact">
+        <a class="btn" href="s/ZKESSLER_RESUME_Feb2026.pdf" target="_blank" rel="noopener">Download resume <span aria-hidden="true">↓</span></a>
+        <a class="contact-link" href="mailto:ZoeDKessler@gmail.com">ZoeDKessler@gmail.com</a>
+        <a class="contact-link" href="tel:+16462097770">646-209-7770</a>
+      </div>
+    </section>
 
-<script src="data/about.js"></script>
-<script src="js/page.js"></script>
+    <!-- 2. personality -->
+    <section class="me">
+      <h2 class="label">Here are some things about me</h2>
+      <p class="intro-line">I lead teams &amp; clients, write jokes, and sweat the details nobody else notices. I’m happiest when the problem is hard, the lesson is new, the craft is exceptional, and the team is laughing.</p>
+      <div class="lovehate">
+        <div><h3>Things I love</h3><p>my family, my job, movies, street vendor hot dogs, being on time, down comforters, museums, my apartment, bathtubs, manicures, new york city, 70’s pacino.</p></div>
+        <div><h3>Things I hate</h3><p>credit card minimums, tall bar stools with no foot rests, when your sock falls behind your foot in your shoe, flossing, being late, chipped nail polish, clothes that fall off hangers in stores, people who are mean to waiters.</p></div>
+      </div>
+      <img class="tucked" src="media/about/photobooth-frame.jpg" alt="Photo booth portrait of Zoe Kessler">
+    </section>
+
+    <!-- 3. recognition -->
+    <section>
+      <h2 class="label">Some cool things</h2>
+      <ul class="honours">
+        <li><a href="http://www.adweek.com/creativity/adweeks-creative-100-the-2017-list-in-alphabetical-order/" target="_blank" rel="noopener">Adweek's Creative 100 List <span>2017</span></a></li>
+        <li><a href="http://adage.com/article/agency-news/finalists-ad-age-s-creativity-awards/312472/" target="_blank" rel="noopener">AdAge's A-List creativity award finalist for CD of the year <span>2018</span></a></li>
+        <li><a href="https://www.thedrum.com/news/2018/10/26/the-drums-50-under-30-us-part-5-meet-the-outstanding-talents-who-complete-our-list" target="_blank" rel="noopener">The Drum’s 50 under 30 list <span>2018</span></a></li>
+      </ul>
+      <p class="small"><strong>Work recognized by:</strong> Cannes, CLIOs, One Show, Andys, Addy’s, Webby’s, ADC, AICP, LIA, NY Festivals, Ad Age A-List &amp; Creativity Awards</p>
+      <p class="aside"><a href="https://www.ispot.tv/ad/Oqk4/dial-clean-and-gentle-body-wash-get-your-hands-on-one" target="_blank" rel="noopener">I was the voice of Dial Soap for a whole year</a>. probably my proudest accolade to date. I sign autographs on a case-by-case basis. for a price.</p>
+    </section>
+
+    <!-- 4. career -->
+    <section>
+      <h2 class="label">Where I used to make things</h2>
+      <ol class="timeline">
+        <li><span class="yr">2024 – 2026</span><div><h3>Johannes Leonardo</h3><p class="title">Executive Creative Director</p><p class="small">Clients: VW</p></div></li>
+        <li><span class="yr">2022 – 2024</span><div><h3>Johannes Leonardo</h3><p class="title">Group Creative Director</p><p class="small">Clients: Uber, Kraft, New Business</p><p class="mgr">CCOs/Managers: Julia Neumann, Jonathan Santana, Jan Jacobs, Leo Premutico</p></div></li>
+        <li><span class="yr">2021 – 2022</span><div><h3>TBWA/Chiat/Day NY</h3><p class="title">Creative Director</p><p class="small">Clients: New Biz, Dial Soap, Snuggle, Facebook Portal</p><p class="mgr">CCO/Manager: Chris Beresford-Hill</p></div></li>
+        <li><span class="yr">2019 – 2021</span><div><h3>Freelance</h3><p class="title">Creative Director</p><p class="small">Wieden+Kennedy Portland, Erich &amp; Kallman, Matter Unlimited, 72&amp;Sunny NY, The&amp;Partnership, Wieden+Kennedy New York, Lightning Orchard, Grey NY</p></div></li>
+        <li><span class="yr">2017 – 2019</span><div><h3>Barton F Graf</h3><p class="title">Creative Director</p><p class="small">Clients: Welch’s Grape Juice, Supercell, Little Caesars</p></div></li>
+        <li><span class="yr">2016 – 2017</span><div><h3>Barton F Graf</h3><p class="title">Sr. Art Director</p><p class="small">Clients: emerald nuts, kettle chips, sour patch kids, supercell, little caesars</p><p class="mgr">CCO/Manager: Gerry Graf</p></div></li>
+        <li><span class="yr">2014 – 2016</span><div><h3>McCann NY</h3><p class="title">Sr. Art Director</p><p class="small">Clients: new york lottery, dentyne ice, jose cuervo, tommee tippee</p><p class="mgr">CCO/Managers: Eric Silver / Rob Reilly</p></div></li>
+        <li><span class="yr">2014</span><div><h3>Droga5</h3><p class="title">Art Director</p><p class="small">Client: google android</p><p class="mgr">ECD/Manager: Jerry Hoak</p></div></li>
+        <li><span class="yr">2011 – 2014</span><div><h3>BBDO NY</h3><p class="title">Jr. Art Director</p><p class="small">Clients: snickers, twix, fedex, visa, footlocker</p><p class="mgr">ECDs/Managers: Peter Kain, Gianfranco Arena, Tom Markham, Greg Hahn, David Lubars</p></div></li>
+      </ol>
+      <h3 class="sub">and before that…</h3>
+      <ul class="before">
+        <li><a href="http://thebwd.com/brands/anthropologie/" target="_blank" rel="noopener">Anthropologie</a>, In-store Window Display Design coordinator, 2011-2012</li>
+        <li><a href="http://www.janineantoni.net/" target="_blank" rel="noopener">Janine Antoni Studio</a>, Artist Assistant, 2011-2012</li>
+        <li><a href="https://www.christies.com/calendar" target="_blank" rel="noopener">Christie’s</a>, Mid-Century Modern Auctions Intern, Summer 2009</li>
+        <li><a href="https://madmuseum.org/" target="_blank" rel="noopener">Museum of Arts and design New York City</a>, Education department intern, Summer 2008</li>
+      </ul>
+    </section>
+
+    <!-- 5. press -->
+    <section>
+      <h2 class="label">Interviews and some other things</h2>
+      <ul class="press">
+        <li><a href="https://nypost.com/2026/02/06/entertainment/the-best-super-bowl-ads-of-2026-according-to-experts/" target="_blank" rel="noopener">NY Post - The Best Superbowl Ads of 2026</a></li>
+        <li><a href="https://nypost.com/2025/04/14/entertainment/white-lotus-handmaids-tale-and-more-when-brand-collabs-go-wrong/" target="_blank" rel="noopener">NY Post — Brand Partnerships Interview</a></li>
+        <li><a href="https://lbbonline.com/news/super-bowl-lix-adland-reactions/" target="_blank" rel="noopener">LBB — Superbowl Reactions</a></li>
+        <li><a href="https://www.adweek.com/convergent-tv/fast-food-streamers/" target="_blank" rel="noopener">Adweek — Fast Food Streamers</a></li>
+        <li><a href="https://www.adweek.com/creativity/comedians-rate-cannes-lions-2024-humor-winners/" target="_blank" rel="noopener">Adweek — Comedy or Ad Comedy?</a></li>
+        <li><a href="https://www.adweek.com/agencies/20-campaigns-creatives-think-will-win-big-at-cannes/" target="_blank" rel="noopener">Adweek - Campaigns that will win big at Cannes</a></li>
+        <li><a href="https://www.adweek.com/convergent-tv/fast-food-streamers/" target="_blank" rel="noopener">Adweek - Fast Food Streamers</a></li>
+        <li><a href="https://www.thedrum.com/news/2018/10/04/creative-director-s-choice-barton-f-graf-s-zoe-kessler-baboon-bag-branding" target="_blank" rel="noopener">Creative Director’s Choice</a> Interview</li>
+        <li><a href="https://www.adweek.com/agencies/barton-f-graf-will-close-ending-its-run-as-advertisings-weirdest-agency/" target="_blank" rel="noopener">Barton F. Graf Will Close, Ending Its Run as Advertising's Weirdest Agency</a></li>
+        <li><a href="https://www.adweek.com/creativity/comedians-rate-cannes-lions-2024-humor-winners/" target="_blank" rel="noopener">Truly Funny or Just Ad Funny? Comedians Assess Cannes Lions Humor Winners</a></li>
+        <li><a href="https://www.aicp.com/events/2018-aicp-week/full-schedule/for-the-greater-good-why-cause-marketing-is-a-must-for-all-brands" target="_blank" rel="noopener">AICP Panel Participant: For the Greater Good, Why Cause Marketing is a Must for all Brands.</a></li>
+        <li><a href="https://we-are-next.com/episodes/zoekessler" target="_blank" rel="noopener">WE ARE NEXT,</a> Podcast Episode Interview</li>
+        <li><a href="http://adweek.libsyn.com/58-secrets-of-modern-storytelling" target="_blank" rel="noopener">Yeah, That’s probably an ad, Adweek podcast episode</a> Interview</li>
+        <li><a href="https://www.campaignlive.com/article/less-advertising-women-persisted/1448722" target="_blank" rel="noopener">NeverTheLess, Campaign</a> Interview</li>
+        <li><a href="https://medium.com/@ZDKNYC/how-my-first-5-minute-comedy-show-is-definitely-going-to-go-3b5d04a8db65" target="_blank" rel="noopener">Wrote this thing</a></li>
+      </ul>
+      <p class="small"><strong>Judge of various shows over the years:</strong> Clios, Super Clios, AICP (multiple years), Ciclope, LIA, NY Festivals, AdWeek Outdoor Impact Awards, Radio Mercury Awards (multiple years), Music Bed Awards</p>
+    </section>
+
+  </main>
+</div>
+
+<script>
+// Coming from the cover flow (about.html#slug) → header links return to that spot
+const from = location.hash.slice(1);
+if (from) {
+  ['workLink', 'nameLink'].forEach(id => document.getElementById(id).href = `index.html#${from}`);
+  document.getElementById('artLink').href = `art.html#${from}`;
+}
+</script>
 </body>
 </html>
