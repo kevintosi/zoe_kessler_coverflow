@@ -74,6 +74,7 @@ main { padding: 0 clamp(16px, 4vw, 48px); }
 
 figure { margin: 0; }
 figure img, .gallery img { width: 100%; height: auto; display: block; cursor: zoom-in; background: #0b0b0b; }
+figure video { width: 100%; height: auto; display: block; background: #0b0b0b; }  /* former GIFs, now looping clips */
 
 .gallery {
   display: grid; gap: 12px;

@@ -29,7 +29,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/volkswagen-drivers-wanted/chrome-capture-2026-2-18-2.gif",
+      "src": "media/volkswagen-drivers-wanted/chrome-capture-2026-2-18-2.mp4",
       "alt": ""
      }
     ],
@@ -50,27 +50,27 @@ window.PROJECT_PAGES = [
     "type": "gallery",
     "images": [
      {
-      "src": "media/volkswagen-drivers-wanted/img-4036.png",
+      "src": "media/volkswagen-drivers-wanted/img-4036.jpg",
       "alt": "IMG_4036.PNG"
      },
      {
-      "src": "media/volkswagen-drivers-wanted/img-4035.png",
+      "src": "media/volkswagen-drivers-wanted/img-4035.jpg",
       "alt": "IMG_4035.PNG"
      },
      {
-      "src": "media/volkswagen-drivers-wanted/img-4034.png",
+      "src": "media/volkswagen-drivers-wanted/img-4034.jpg",
       "alt": "IMG_4034.PNG"
      },
      {
-      "src": "media/volkswagen-drivers-wanted/img-4033.png",
+      "src": "media/volkswagen-drivers-wanted/img-4033.jpg",
       "alt": "IMG_4033.PNG"
      },
      {
-      "src": "media/volkswagen-drivers-wanted/img-4032.png",
+      "src": "media/volkswagen-drivers-wanted/img-4032.jpg",
       "alt": "IMG_4032.PNG"
      },
      {
-      "src": "media/volkswagen-drivers-wanted/img-4029.png",
+      "src": "media/volkswagen-drivers-wanted/img-4029.jpg",
       "alt": "IMG_4029.PNG"
      }
     ]
@@ -100,7 +100,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/volkswagen-drivers-wanted/marketingbrew.png",
+      "src": "media/volkswagen-drivers-wanted/marketingbrew.jpg",
       "alt": ""
      }
     ],
@@ -120,7 +120,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/volkswagen-drivers-wanted/screenshot-2026-02-18-at-8-46-02-am.png",
+      "src": "media/volkswagen-drivers-wanted/screenshot-2026-02-18-at-8-46-02-am.jpg",
       "alt": ""
      }
     ],
@@ -297,7 +297,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/uberteen/screen-shot-2023-11-15-at-9-32-47-am.png",
+      "src": "media/uberteen/screen-shot-2023-11-15-at-9-32-47-am.jpg",
       "alt": ""
      }
     ],
@@ -465,7 +465,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/hbo/image-asset.png",
+      "src": "media/hbo/image-asset.jpg",
       "alt": ""
      }
     ],
@@ -478,7 +478,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/hbo/image-asset-2.png",
+      "src": "media/hbo/image-asset-2.jpg",
       "alt": ""
      }
     ],
@@ -491,7 +491,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/hbo/image-asset-3.png",
+      "src": "media/hbo/image-asset-3.jpg",
       "alt": ""
      }
     ],
@@ -574,7 +574,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "media/coverage-coalition/aca-animation-xray.gif",
+          "src": "media/coverage-coalition/aca-animation-xray.mp4",
           "alt": ""
          }
         ],
@@ -584,7 +584,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "media/coverage-coalition/aca-animation-dontdie.gif",
+          "src": "media/coverage-coalition/aca-animation-dontdie.mp4",
           "alt": ""
          }
         ],
@@ -605,7 +605,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "media/coverage-coalition/aca-animation-sign.gif",
+              "src": "media/coverage-coalition/aca-animation-sign.mp4",
               "alt": ""
              }
             ],
@@ -620,7 +620,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "media/coverage-coalition/aca-animation-leg.gif",
+              "src": "media/coverage-coalition/aca-animation-leg.mp4",
               "alt": ""
              }
             ],
@@ -640,7 +640,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "media/coverage-coalition/aca-animation-bandaid.gif",
+              "src": "media/coverage-coalition/aca-animation-bandaid.mp4",
               "alt": ""
              }
             ],
@@ -655,7 +655,7 @@ window.PROJECT_PAGES = [
             "type": "image",
             "images": [
              {
-              "src": "media/coverage-coalition/aca-animation-steam.gif",
+              "src": "media/coverage-coalition/aca-animation-steam.mp4",
               "alt": ""
              }
             ],
@@ -684,7 +684,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "media/coverage-coalition/getgood.gif",
+          "src": "media/coverage-coalition/getgood.mp4",
           "alt": ""
          }
         ],
@@ -699,7 +699,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "media/coverage-coalition/jc-dont-die.gif",
+          "src": "media/coverage-coalition/jc-dont-die.mp4",
           "alt": ""
          }
         ],
@@ -769,7 +769,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "media/coverage-coalition/image-asset.png",
+          "src": "media/coverage-coalition/image-asset.jpg",
           "alt": ""
          }
         ],
@@ -829,7 +829,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/hinge/hinge-a-7ave.png",
+      "src": "media/hinge/hinge-a-7ave.jpg",
       "alt": ""
      }
     ],
@@ -1180,7 +1180,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-19-at-2-13-31-pm.png",
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-19-at-2-13-31-pm.jpg",
       "alt": ""
      }
     ],
@@ -1247,7 +1247,7 @@ window.PROJECT_PAGES = [
         "type": "image",
         "images": [
          {
-          "src": "media/pagevw/screen-shot-2024-09-27-at-10-28-24-am.png",
+          "src": "media/pagevw/screen-shot-2024-09-27-at-10-28-24-am.jpg",
           "alt": ""
          }
         ],
@@ -1261,7 +1261,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-57-pm.png",
+      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-57-pm.jpg",
       "alt": ""
      }
     ],
@@ -1271,7 +1271,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-36-pm.png",
+      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-36-pm.jpg",
       "alt": ""
      }
     ],
@@ -1281,7 +1281,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-26-pm.png",
+      "src": "media/pagevw/screen-shot-2024-07-30-at-4-53-26-pm.jpg",
       "alt": ""
      }
     ],
@@ -1322,7 +1322,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/vw-tiguan/screen-shot-2025-06-18-at-10-38-59-am.png",
+      "src": "media/vw-tiguan/screen-shot-2025-06-18-at-10-38-59-am.jpg",
       "alt": ""
      }
     ],
@@ -1332,7 +1332,7 @@ window.PROJECT_PAGES = [
     "type": "image",
     "images": [
      {
-      "src": "media/vw-tiguan/screen-shot-2025-06-11-at-9-07-01-am.png",
+      "src": "media/vw-tiguan/screen-shot-2025-06-11-at-9-07-01-am.jpg",
       "alt": ""
      }
     ],

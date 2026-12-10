@@ -62,6 +62,15 @@
       case 'image': {
         const fig = el('figure');
         item.images.forEach(im => {
+          // former GIFs are short silent MP4s now: play them like a GIF (loop, no controls)
+          if (/\.mp4$/i.test(im.src)) {
+            const v = document.createElement('video');
+            Object.assign(v, { src: im.src, poster: im.src.replace(/\.mp4$/i, '.jpg'),
+                               muted: true, loop: true, autoplay: true, playsInline: true, preload: 'metadata' });
+            v.setAttribute('aria-label', im.alt || '');
+            fig.appendChild(v);
+            return;
+          }
           const pic = el('img');
           pic.src = img(im.src); pic.alt = im.alt || ''; pic.loading = 'lazy';
           fig.appendChild(pic);

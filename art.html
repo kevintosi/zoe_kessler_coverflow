@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Non-Work Work — Zoe Kessler</title>
+<meta name="description" content="Paintings and other non-work work by Zoe Kessler, Executive Creative Director.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zoe Kessler">
+<meta property="og:title" content="Non-Work Work — Zoe Kessler">
+<meta property="og:description" content="Paintings and other non-work work by Zoe Kessler, Executive Creative Director.">
+<meta property="og:url" content="https://zoe-kessler.com/art.html">
+<meta property="og:image" content="https://zoe-kessler.com/media/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
@@ -48,14 +61,15 @@
    To add, remove or reorder art, edit that file. */
 const pieces = window.ART_PAGE.content
   .flatMap(block => block.images || [])
-  .map(im => ({ img: im.src, alt: im.alt || '' }));
+  // gallery shows the web-size copy in media/art/sm/; the viewer opens the full-size one
+  .map(im => ({ img: im.src.replace('media/art/', 'media/art/sm/'), full: im.src, alt: im.alt || '' }));
 
 const lb = document.getElementById('lightbox');
 const lbImg = lb.querySelector('img');
 let at = 0;
 function show(i) {
   at = (i + pieces.length) % pieces.length;
-  lbImg.src = pieces[at].img;
+  lbImg.src = pieces[at].full;
   lbImg.alt = pieces[at].alt;
   flow.goToIndex(at);              // keep the cover flow in step behind the viewer
 }

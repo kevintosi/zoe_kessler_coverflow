@@ -62,3 +62,13 @@ Each page is `{ slug, title, content: [...] }`; blocks:
   hand edits — don't run it now that content is edited here.
 - `netlify.toml` is left over from an earlier Netlify draft; GitHub Pages
   ignores it (its noindex header does not apply to the live site).
+
+## Images & speed
+- Keep project images web-sized: max ~1800px wide, JPEG quality ~80 (`sips -s format jpeg
+  -s formatOptions 80 --resampleWidth 1800 in --out out.jpg`). Screenshots too (PNG→JPG).
+- Non-Work Work: the flow shows `media/art/sm/<file>` (1100px); clicking opens the
+  full-size `media/art/<file>` (2000px). A new painting needs both.
+- No GIFs on project pages: convert with `swift tools/gif2mp4.swift in.gif out.mp4`, plus a
+  `.jpg` poster of the same name; an `.mp4` in an image block plays as a silent loop.
+- Link preview card `media/share.jpg` and the icons (`favicon.svg`, `favicon-32.png`,
+  `apple-touch-icon.png`) come from `swift tools/make_share_images.swift`.
