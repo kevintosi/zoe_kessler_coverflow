@@ -83,3 +83,5 @@ Each page is `{ slug, title, content: [...] }`; blocks:
   `swift tools/make_reel.swift tools/reel.txt media/covers/reel.mp4`.
 - Owner's rule for the reel: video only; the Hinge out-of-home stills are the one exception.
   No title or number shows under it (`bare: true`), and projects count 01–16 without it.
+- `footage/` (not published, in .gitignore) holds full-quality films the owner downloaded
+  from Vimeo for cutting the reel. Rebuilding the reel needs those files on this Mac.

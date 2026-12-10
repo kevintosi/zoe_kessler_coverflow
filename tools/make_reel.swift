@@ -19,6 +19,7 @@ let lines = try! String(contentsOfFile: args[1], encoding: .utf8)
 let outURL = URL(fileURLWithPath: args[2])
 try? FileManager.default.removeItem(at: outURL)
 let writer = try! AVAssetWriter(outputURL: outURL, fileType: .mp4)
+writer.shouldOptimizeForNetworkUse = true   // index at the front: plays sooner, reads cleanly in browsers
 let input = AVAssetWriterInput(mediaType: .video, outputSettings: [
     AVVideoCodecKey: AVVideoCodecType.h264, AVVideoWidthKey: W, AVVideoHeightKey: H,
     AVVideoCompressionPropertiesKey: [AVVideoAverageBitRateKey: 1_800_000,
