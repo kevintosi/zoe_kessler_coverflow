@@ -1306,15 +1306,17 @@ window.PROJECT_PAGES = [
    },
    {
     "type": "video",
-    "src": "https://player.vimeo.com/video/507250965",
+    "src": "media/discover-turtle/discover-turtle.mp4",
     "ratio": 1.7778,
-    "caption": "Turtle :30"
+    "caption": "Turtle :30",
+    "poster": "media/discover-turtle/discover-turtle.jpg"
    },
    {
     "type": "video",
-    "src": "https://player.vimeo.com/video/507233643",
+    "src": "media/discover-turtle/discover-choo-choo.mp4",
     "ratio": 1.7778,
-    "caption": "Choo Choo :30"
+    "caption": "Choo Choo :30",
+    "poster": "media/discover-turtle/discover-choo-choo.jpg"
    },
    {
     "type": "text",

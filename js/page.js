@@ -41,6 +41,7 @@
         if (item.hls || /\.mp4($|\?)/i.test(item.src)) {
           const v = document.createElement('video');
           v.controls = true; v.playsInline = true; v.preload = 'metadata';
+          if (item.poster) v.poster = item.poster;
           if (!item.hls) v.src = item.src;   // local MP4 in media/
           // hls.js first (Chrome can claim native HLS "maybe" and then fail); native for iPhone Safari
           else if (window.Hls && Hls.isSupported()) { const h = new Hls(); h.loadSource(item.src); h.attachMedia(v); }
