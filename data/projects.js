@@ -1058,6 +1058,112 @@ window.PROJECT_PAGES = [
   ]
  },
  {
+  "slug": "instagram-teen-accounts",
+  "title": "Instagram Teen Accounts",
+  "content": [
+   {
+    "type": "text",
+    "html": "<p>Meta / Public Affairs · 2026</p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/1222141747",
+    "ratio": 1.7778
+   }
+  ]
+ },
+ {
+  "slug": "facebook-portal",
+  "title": "Facebook Portal: Painting",
+  "content": [
+   {
+    "type": "text",
+    "html": "<p>AGENCY: TBWA/Chiat/Day NY · 2021</p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/643958417",
+    "ratio": 1.7778
+   }
+  ]
+ },
+ {
+  "slug": "discover-turtle",
+  "title": "Discover: Turtle",
+  "content": [
+   {
+    "type": "text",
+    "html": "<p>2021</p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/507250965",
+    "ratio": 1.7778
+   }
+  ]
+ },
+ {
+  "slug": "little-caesars",
+  "title": "Little Caesars",
+  "content": [
+   {
+    "type": "text",
+    "center": true,
+    "html": "<h1>LITTLE CAESARS: 5 MEAT FEAST</h1><p>The Little Caesars Five Meat Feast is a pizza with mountainous amounts of ham, beef, bacon, sausage and pepperoni.</p><p>AGENCY: Barton F Graf · 2017–2019</p>"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/332970909",
+    "ratio": 1.7778,
+    "caption": "Fainting"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/332864722",
+    "ratio": 1.7778,
+    "caption": "Drummer"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/225133825",
+    "ratio": 1.7778,
+    "caption": "Extra Most Bestest Pizza: Secret Message"
+   }
+  ]
+ },
+ {
+  "slug": "bobs-discount-furniture",
+  "title": "Bob's Discount Furniture",
+  "content": [
+   {
+    "type": "text",
+    "html": "<p>2019</p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/345027677",
+    "ratio": 1.7778,
+    "caption": "Remember"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/344897287",
+    "ratio": 1.7778,
+    "caption": "Joking"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/347753403",
+    "ratio": 1.7778,
+    "caption": "School Play"
+   }
+  ]
+ },
+ {
   "slug": "uber-get-your-ride-right",
   "title": "Uber: Get your ride right",
   "content": [
