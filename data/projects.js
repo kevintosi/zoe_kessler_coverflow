@@ -189,137 +189,6 @@ window.PROJECT_PAGES = [
   ]
  },
  {
-  "slug": "uber-get-your-ride-right",
-  "title": "Uber: Get your ride right",
-  "content": [
-   {
-    "type": "text",
-    "html": "<h1>UBER: GET YOUR RIDE RIGHT</h1>",
-    "center": true
-   },
-   {
-    "type": "text",
-    "html": "<p><strong>Uber </strong>has revolutionized the way people move, with a long history of providing effective solutions focused on key life moments. Yet, a majority of rides happen on UberX despite an entire portfolio of products designed to help you better meet the needs of your experience. We’re here to remind them there’s more to Uber. </p><p>This is the first installment of our new Get Your Ride Right platform. </p>",
-    "center": true
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/763787780?h=d47cead1e9&app_id=122963"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/763818327?h=f3433c8217&app_id=122963"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/766137036?h=7a90a34e9a&app_id=122963"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-12-at-1-39-24-pm.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-09-at-9-44-46-am.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>OH AND WE LOVEEEE CONTEXTUAL OUT OF HOMEEEEE!!</p>",
-    "center": true
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/chi-redstar-2600-lincolnpark-1.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": "Lincoln Park, Chicago"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/chi-sway-chi-27mm-wrigleyville-3.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": "Wrigleyville, Chicago"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/ny-lamar-1237-delancey-2-editv2-2.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": "Lower East Side, NYC"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/ny-pearl-ny28-williamsburg-1-edit-1.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": "Williamsburg, NY"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/la-big-lasp103-santamonica-1-edit.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": "Santa Monica, LA"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/mia-pivot-miadbs12.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": "South Beach, Miami"
-   },
-   {
-    "type": "text",
-    "html": "<p>Featured in <a href=\"https://adage.com/article/special-report-creativity-top-5/top-5-creative-ads-kroger-uber-british-airways-and-more/2446601 \" target=\"_blank\" rel=\"noopener\">AdAge</a>, The Drum, <a href=\"https://reel360.com/article/uber-wants-you-to-get-your-ride-right-in-new-spots/\" target=\"_blank\" rel=\"noopener\">Reel360</a>, <a href=\"https://musebycl.io/music/ubers-ride-right-ads-really-pop-thanks-awesome-tracks\" target=\"_blank\" rel=\"noopener\">Muse by Clio</a></p><p>AGENCY: Johannes Leonardo</p><p>WRITERS: Matt Sorrell, Kevin Fitz, Zoe Myers</p><p>ART DIRECTORS: Boris Opacic, Marjorie Vardo, Katyana O’Neil</p><p>CD: Jim Robbins</p><p>GCD: Zoe Kessler</p><p>CCO: Julia Neumann</p><p>PRODUCER: Kelly Treadway</p><p>EP: Brett Fisher</p><p>ACCT TEAM: Trevor Mundt, Jack Beck, Joel Babasa, Kate Callander</p><p>STRAT TEAM: Annie Yuan, Sean Guthrie</p><p>DIRECTOR: Jim Jenkins, O Positive</p><p>EDITOR: Pamela Petruski</p><p>COLOR: Sofie Borup</p><p>MIX: T. Tate at Heard City</p>",
-    "center": true
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-19-at-2-13-31-pm.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   }
-  ]
- },
- {
   "slug": "grapes",
   "title": "Welch's Grape Juice",
   "content": [
@@ -519,6 +388,803 @@ window.PROJECT_PAGES = [
     "type": "text",
     "html": "<p>AGENCY: Johannes Leonardo</p><p>CCO: Julia Neumann</p><p>GCD: Zoe Kessler</p><p>CD: Jim Robbins</p><p>WRITERS: Paula Gete-Alonso, Laura Shear</p><p>ART DIRECTORS: Anna Cevallos, Claire Golladay</p><p>DESIGN LEAD: Charles Watlington</p><p>DESIGNERS: Isobel Connelley &amp; Sarah Fitzgerald</p><p>PRODUCER: Kelly Treadway</p><p>PRODUCER: Zach Zutler</p><p>EP: Brett Fisher</p><p>ACCT TEAM: Trevor Mundt, Jack Beck, Joel Babasa, Kate Callander, Bryan Yasko</p><p>STRAT TEAM: Annie Yuan, Sean Guthrie, Haley Darrah</p><p>DIRECTOR: Ian Pons Jewell, ProdCo</p><p>EDITOR: Tobias Suhm, The Den</p><p>COLOR: Tim Masick</p><p>MIX, SFX, MUSIC SCORE: Strings and Tins</p>",
     "center": true
+   }
+  ]
+ },
+ {
+  "slug": "hbo",
+  "title": "HBO",
+  "content": [
+   {
+    "type": "text",
+    "html": "<h1>HBO: DOCTOR COMMENTARIES</h1><p>The more we talk about mental illness, the less stigmatized it becomes and the easier it is for people to get the help they need. In this campaign, I worked with the HBO team at Wieden + Kennedy NY to destigmatize mental illness by looking at themes portrayed in HBO shows.  In partnership with mental health awareness organization, NAMI, we're able to offer help to those who need it and show that HBO is an ally to all those struggling from mental illness.</p><p>In Doctor Commentaries, we interviewed a cognitive behavioral psychologist, Dr. Ali Mattu, to break down themes of mental illness in HBO programming. These films are those interviews. </p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/367321933?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "text",
+    "html": "<p>This sizzle film was developed by the internal HBO team but it’s a good explanation of the idea.</p><p><strong>Doctor Commentaries are below:</strong></p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/367316057?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/367316158?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/367312895?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/368578910?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/380681330?app_id=122963"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/380681154?app_id=122963"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/367315581?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "hr"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/380678469?app_id=122963"
+   },
+   {
+    "type": "text",
+    "html": "<p>BELOW IS SOME OF THE PRESS WE RECEIVED ABOUT THE PROJECT</p>",
+    "center": true
+   },
+   {
+    "type": "hr"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hbo/image-asset.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "hr"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hbo/image-asset-2.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "hr"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hbo/image-asset-3.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>CREDITS: </p><p>AGENCY: Wieden + Kennedy NY</p><p>CD’s: Jaclyn Crowley / Sean Mclaughlin</p><p>Creatives: <a href=\"https://cargocollective.com/willbinder/Will-Binder-Copywriter\" target=\"_blank\" rel=\"noopener\">Will Binder</a> /<a href=\"http://www.blair-warren.com/about\" target=\"_blank\" rel=\"noopener\"> Blair Warren</a> / Zoe Kessler</p><p>Sr. Producer: Kim Edwards</p><p>Director: Joint productions / Jihye Ku</p><p>Editors: final cut editorial / Ashley Kreamer / Michael Dart Wadsworth / Chris Rizzo</p><p>Mix: Significant others / Terressa Tate</p>",
+    "center": false
+   }
+  ]
+ },
+ {
+  "slug": "supercell",
+  "title": "Supercell",
+  "content": [
+   {
+    "type": "text",
+    "html": "<p>AGENCY: Barton F Graf</p><p>Lonely At the Top:</p><p>partner: Molly Wilkof</p><p>CD: Ian Reichenthal</p><p>The Tale of the Goblin Wizard</p><p>CD partner: Avi Baliga</p><p>Creatives: Lucas Tristao, Mike Lomanto</p><p>Star Level: </p><p>CD partner: Avi Baliga</p><p>creatives: Lucas Tristao, Jake Tannery, Owen Weeks, Corey Thomas</p><p>Clan Wars: </p><p>CD Partner: Avi Baliga</p><p>creatives: Lucas Tristao, Mike Devine</p><p>Clan War Leagues:</p><p>Creatives &amp; CD’s: Me and Avi Baliga</p>",
+    "center": false
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/221592060?wmode=opaque&api=1",
+    "ratio": 1.7778,
+    "caption": "It's Lonely at the Top"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/409912541?app_id=122963&wmode=opaque",
+    "ratio": 1.775,
+    "caption": "TheTaleoftheGoblinWizard"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/304496419?app_id=122963&wmode=opaque",
+    "ratio": 1.7778,
+    "caption": "Clash Royale: Star Level"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/267690883?app_id=122963&wmode=opaque",
+    "ratio": 1.7778,
+    "caption": "CLASH ROYALE \"Dramatic Approach\""
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/298180352?app_id=122963&wmode=opaque",
+    "ratio": 1.7778,
+    "caption": "EIGHT MICE BLENDER"
+   }
+  ]
+ },
+ {
+  "slug": "coverage-coalition",
+  "title": "Coverage Coalition",
+  "content": [
+   {
+    "type": "text",
+    "html": "<h1><strong>THE COVERAGE COALITION</strong></h1>",
+    "center": true
+   },
+   {
+    "type": "text",
+    "html": "<p><strong>We’re in advertising. Which means we’re good at telling people about stuff.</strong></p><p>So when Donald Trump decided to slash the advertising budget for Obamacare open enrollment by 90%, we thought, “Hey! That ain’t right!”</p><p>We decided to do what Trump wouldn’t: tell people about Obamacare open enrollment, and do everything we could to make up that 90%</p><p><strong>HERE ARE JUST A FEW OF THE POSTS WE MADE. WE PROMOTED THEM ON SOCIAL MEDIA AND REACHED OVER A MILLION PEOPLE. </strong></p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "ratio": 1.7778,
+    "src": "https://player.vimeo.com/video/271349706?app_id=122963&wmode=opaque"
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 4,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/aca-animation-xray.gif",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       },
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/aca-animation-dontdie.gif",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     },
+     {
+      "span": 8,
+      "items": [
+       {
+        "type": "row",
+        "cols": [
+         {
+          "span": 4,
+          "items": [
+           {
+            "type": "image",
+            "images": [
+             {
+              "src": "media/coverage-coalition/aca-animation-sign.gif",
+              "alt": ""
+             }
+            ],
+            "caption": ""
+           }
+          ]
+         },
+         {
+          "span": 4,
+          "items": [
+           {
+            "type": "image",
+            "images": [
+             {
+              "src": "media/coverage-coalition/aca-animation-leg.gif",
+              "alt": ""
+             }
+            ],
+            "caption": ""
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "row",
+        "cols": [
+         {
+          "span": 4,
+          "items": [
+           {
+            "type": "image",
+            "images": [
+             {
+              "src": "media/coverage-coalition/aca-animation-bandaid.gif",
+              "alt": ""
+             }
+            ],
+            "caption": ""
+           }
+          ]
+         },
+         {
+          "span": 4,
+          "items": [
+           {
+            "type": "image",
+            "images": [
+             {
+              "src": "media/coverage-coalition/aca-animation-steam.gif",
+              "alt": ""
+             }
+            ],
+            "caption": ""
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "html": "<p><strong>AND HERE ARE SOME POSTS OUR FRIENDS FROM OTHER AGENCIES MADE ONCE THEY JOINED THE COALITION.</strong></p>",
+    "center": true
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/getgood.gif",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/jc-dont-die.gif",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/peaceofmind.jpg",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/takecare.jpg",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/zender-bluearm.jpg",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/coverage-coalition/image-asset.png",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "html": "<p>We created several :30, :15, and :06 second commercials to run on donated media throughout the enrollment period. They were recorded in both spanish and english versions and helped us reach a ton more people.</p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "ratio": 1.7792,
+    "src": "//www.youtube.com/embed/tcxtUK5Ccfo?wmode=opaque&enablejsapi=1"
+   },
+   {
+    "type": "text",
+    "html": "<p><strong>THIS IS THE COVERAGE COALITION WEBSITE WHERE WE GAVE OUR BRIEF TO PEOPLE TO JOIN US. WE ALSO COLLECTED STATS AND ALL THE COLLECTIVE IMAGERY WE CREATED FOR THE CAMPAIGN.</strong></p>",
+    "center": true
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/coverage-coalition/cc-website-home-v23.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>AGENCY: Barton F Graf</p><p>DESIGNERS: ELENA WOZNICK, COREY THOMAS, CHRIS KELLEY, ROGER BOVA</p><p>CD'S: BRAD PHIFER, ZOE KESSLER</p><p>ACCOUNT: KATE CALLANDER </p><p>STRATEGY: LYNN CHU, AMANDA PERRING</p><p>WEBSITE DEVELOPMENT: OWEN WEEKS</p>",
+    "center": true
+   }
+  ]
+ },
+ {
+  "slug": "hinge",
+  "title": "Hinge",
+  "content": [
+   {
+    "type": "text",
+    "html": "<h1>HINGE: SHARE SOMETHING REAL, CONTEXTUAL OOH</h1>",
+    "center": true
+   },
+   {
+    "type": "text",
+    "html": "<p>The dating app world can be brutal, and in an age where we're all making really informed decisions, where we research the best taco for 3 hours before we decide where to go, we are still so frivolous on dating apps, judging people only by how they look and swiping past people that could be someone we'd like to meet. Enter: Hinge. Hinge is where people are more themselves than anywhere else. They've rebuilt their app so people are prompted to reveal a bit more about themselves in order to find something real. </p><p>Hinge's passion for enabling people to find something real inspired us to write nine original stories using actual prompts available on their app. We hope that those who are feeling a little down about the dating app world will find a new sense of optimism and look forward to dating again. </p><p><br></p><p>Featured in: <a href=\"http://www.adweek.com/creativity/hinge-tells-charming-dating-stories-in-long-copy-site-specific-ads-in-nyc/\" target=\"_blank\" rel=\"noopener\">Adweek</a>, <a href=\"https://www.campaignlive.com/article/why-dating-app-went-out-of-home-search-better-connections/1447760\" target=\"_blank\" rel=\"noopener\">Campaign Mag</a>, <a href=\"http://blog.globalwebindex.net/marketing/campaign-of-the-month-hinge/?utm_content=62235549&amp;utm_medium=social&amp;utm_source=twitter\" target=\"_blank\" rel=\"noopener\">Global Web Index</a>: Campaign of the Month</p><p>We were also interviewed by the <a href=\"http://adweek.libsyn.com/58-secrets-of-modern-storytelling\" target=\"_blank\" rel=\"noopener\">Adweek Podcast.</a> </p>",
+    "center": false
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-a-7ave.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/image-asset.jpeg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-bk-206-9n15st-brooklyn-p-r2.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-4.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-n14-berry-nysobk215-9fthx19ftw-2-p-r3.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-1.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-phonebooth-37x77-pukashellupdate-rf.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/hinge/hinge-phonebooth-50x26-ferryupdate-rf.jpg",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/hinge/hinge-wildposting-48wx72h-p-r4d2.jpg",
+          "alt": ""
+         }
+        ],
+        "caption": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/hinge/hinge-wildposting-48wx72h-p-r32.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "text",
+    "html": "<p><strong>We also developed a brand book for Hinge that served as kind of a north star for us throughout the campaign process. (click to read)</strong></p>",
+    "center": false
+   },
+   {
+    "type": "gallery",
+    "images": [
+     {
+      "src": "media/hinge/1-page-01.jpg",
+      "alt": "1_Page_01.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-03.jpg",
+      "alt": "1_Page_03.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-04.jpg",
+      "alt": "1_Page_04.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-05.jpg",
+      "alt": "1_Page_05.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-06.jpg",
+      "alt": "1_Page_06.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-07.jpg",
+      "alt": "1_Page_07.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-08.jpg",
+      "alt": "1_Page_08.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-09.jpg",
+      "alt": "1_Page_09.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-10.jpg",
+      "alt": "1_Page_10.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-11.jpg",
+      "alt": "1_Page_11.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-12.jpg",
+      "alt": "1_Page_12.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-13.jpg",
+      "alt": "1_Page_13.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-14.jpg",
+      "alt": "1_Page_14.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-15.jpg",
+      "alt": "1_Page_15.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-16.jpg",
+      "alt": "1_Page_16.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-17.jpg",
+      "alt": "1_Page_17.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-18.jpg",
+      "alt": "1_Page_18.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-19.jpg",
+      "alt": "1_Page_19.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-20.jpg",
+      "alt": "1_Page_20.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-21.jpg",
+      "alt": "1_Page_21.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-22.jpg",
+      "alt": "1_Page_22.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-23.jpg",
+      "alt": "1_Page_23.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-24.jpg",
+      "alt": "1_Page_24.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-25.jpg",
+      "alt": "1_Page_25.jpg"
+     },
+     {
+      "src": "media/hinge/1-page-28.jpg",
+      "alt": "1_Page_28.jpg"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "html": "<p>AGENCY: Barton F Graf</p><p>CD's: Matt Moore and Jonathan Vingiano</p><p>CW/Partner: Molly Wilkof</p><p>Designers: Chris Kelley and Roger Bova</p>",
+    "center": true
+   }
+  ]
+ },
+ {
+  "slug": "uber-get-your-ride-right",
+  "title": "Uber: Get your ride right",
+  "content": [
+   {
+    "type": "text",
+    "html": "<h1>UBER: GET YOUR RIDE RIGHT</h1>",
+    "center": true
+   },
+   {
+    "type": "text",
+    "html": "<p><strong>Uber </strong>has revolutionized the way people move, with a long history of providing effective solutions focused on key life moments. Yet, a majority of rides happen on UberX despite an entire portfolio of products designed to help you better meet the needs of your experience. We’re here to remind them there’s more to Uber. </p><p>This is the first installment of our new Get Your Ride Right platform. </p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/763787780?h=d47cead1e9&app_id=122963"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/763818327?h=f3433c8217&app_id=122963"
+   },
+   {
+    "type": "video",
+    "ratio": 1.775,
+    "src": "https://player.vimeo.com/video/766137036?h=7a90a34e9a&app_id=122963"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-12-at-1-39-24-pm.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-09-at-9-44-46-am.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
+   },
+   {
+    "type": "text",
+    "html": "<p>OH AND WE LOVEEEE CONTEXTUAL OUT OF HOMEEEEE!!</p>",
+    "center": true
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/chi-redstar-2600-lincolnpark-1.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": "Lincoln Park, Chicago"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/chi-sway-chi-27mm-wrigleyville-3.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": "Wrigleyville, Chicago"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/ny-lamar-1237-delancey-2-editv2-2.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": "Lower East Side, NYC"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/ny-pearl-ny28-williamsburg-1-edit-1.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": "Williamsburg, NY"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/la-big-lasp103-santamonica-1-edit.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": "Santa Monica, LA"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/mia-pivot-miadbs12.jpg",
+      "alt": ""
+     }
+    ],
+    "caption": "South Beach, Miami"
+   },
+   {
+    "type": "text",
+    "html": "<p>Featured in <a href=\"https://adage.com/article/special-report-creativity-top-5/top-5-creative-ads-kroger-uber-british-airways-and-more/2446601 \" target=\"_blank\" rel=\"noopener\">AdAge</a>, The Drum, <a href=\"https://reel360.com/article/uber-wants-you-to-get-your-ride-right-in-new-spots/\" target=\"_blank\" rel=\"noopener\">Reel360</a>, <a href=\"https://musebycl.io/music/ubers-ride-right-ads-really-pop-thanks-awesome-tracks\" target=\"_blank\" rel=\"noopener\">Muse by Clio</a></p><p>AGENCY: Johannes Leonardo</p><p>WRITERS: Matt Sorrell, Kevin Fitz, Zoe Myers</p><p>ART DIRECTORS: Boris Opacic, Marjorie Vardo, Katyana O’Neil</p><p>CD: Jim Robbins</p><p>GCD: Zoe Kessler</p><p>CCO: Julia Neumann</p><p>PRODUCER: Kelly Treadway</p><p>EP: Brett Fisher</p><p>ACCT TEAM: Trevor Mundt, Jack Beck, Joel Babasa, Kate Callander</p><p>STRAT TEAM: Annie Yuan, Sean Guthrie</p><p>DIRECTOR: Jim Jenkins, O Positive</p><p>EDITOR: Pamela Petruski</p><p>COLOR: Sofie Borup</p><p>MIX: T. Tate at Heard City</p>",
+    "center": true
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/uber-get-your-ride-right/screen-shot-2022-12-19-at-2-13-31-pm.png",
+      "alt": ""
+     }
+    ],
+    "caption": ""
    }
   ]
  },
@@ -1092,672 +1758,6 @@ window.PROJECT_PAGES = [
    {
     "type": "text",
     "html": "<p>Over a billion impressions. yes a <strong>billion</strong>. 1,225,089,984.</p><p>Featured In: CNN, Today Show, Allure, Forbes, Adweek, Adage, Allure, The Drum, Thrillist, Yahoo, Food &amp; Wine, Fansided, Decatur Daily…among others.</p><p>GCD: Zoe Kessler; Creative Leads: <a href=\"http://lanniehartley.com/\" target=\"_blank\" rel=\"noopener\">Lannie Hartley</a> &amp; <a href=\"https://www.andrewfchin.com\" target=\"_blank\" rel=\"noopener\">Andrew Chin</a></p><p>at <a href=\"https://johannesleonardo.com/\" target=\"_blank\" rel=\"noopener\">Johannes Leonardo</a></p><p>Photographer: <a href=\"https://blaisecepis.com/\" target=\"_blank\" rel=\"noopener\">Blaise Cepis</a></p>",
-    "center": true
-   }
-  ]
- },
- {
-  "slug": "coverage-coalition",
-  "title": "Coverage Coalition",
-  "content": [
-   {
-    "type": "text",
-    "html": "<h1><strong>THE COVERAGE COALITION</strong></h1>",
-    "center": true
-   },
-   {
-    "type": "text",
-    "html": "<p><strong>We’re in advertising. Which means we’re good at telling people about stuff.</strong></p><p>So when Donald Trump decided to slash the advertising budget for Obamacare open enrollment by 90%, we thought, “Hey! That ain’t right!”</p><p>We decided to do what Trump wouldn’t: tell people about Obamacare open enrollment, and do everything we could to make up that 90%</p><p><strong>HERE ARE JUST A FEW OF THE POSTS WE MADE. WE PROMOTED THEM ON SOCIAL MEDIA AND REACHED OVER A MILLION PEOPLE. </strong></p>",
-    "center": true
-   },
-   {
-    "type": "video",
-    "ratio": 1.7778,
-    "src": "https://player.vimeo.com/video/271349706?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "row",
-    "cols": [
-     {
-      "span": 4,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/aca-animation-xray.gif",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       },
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/aca-animation-dontdie.gif",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     },
-     {
-      "span": 8,
-      "items": [
-       {
-        "type": "row",
-        "cols": [
-         {
-          "span": 4,
-          "items": [
-           {
-            "type": "image",
-            "images": [
-             {
-              "src": "media/coverage-coalition/aca-animation-sign.gif",
-              "alt": ""
-             }
-            ],
-            "caption": ""
-           }
-          ]
-         },
-         {
-          "span": 4,
-          "items": [
-           {
-            "type": "image",
-            "images": [
-             {
-              "src": "media/coverage-coalition/aca-animation-leg.gif",
-              "alt": ""
-             }
-            ],
-            "caption": ""
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "row",
-        "cols": [
-         {
-          "span": 4,
-          "items": [
-           {
-            "type": "image",
-            "images": [
-             {
-              "src": "media/coverage-coalition/aca-animation-bandaid.gif",
-              "alt": ""
-             }
-            ],
-            "caption": ""
-           }
-          ]
-         },
-         {
-          "span": 4,
-          "items": [
-           {
-            "type": "image",
-            "images": [
-             {
-              "src": "media/coverage-coalition/aca-animation-steam.gif",
-              "alt": ""
-             }
-            ],
-            "caption": ""
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "type": "text",
-    "html": "<p><strong>AND HERE ARE SOME POSTS OUR FRIENDS FROM OTHER AGENCIES MADE ONCE THEY JOINED THE COALITION.</strong></p>",
-    "center": true
-   },
-   {
-    "type": "row",
-    "cols": [
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/getgood.gif",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     },
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/jc-dont-die.gif",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "type": "row",
-    "cols": [
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/peaceofmind.jpg",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     },
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/takecare.jpg",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "type": "row",
-    "cols": [
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/zender-bluearm.jpg",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     },
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/coverage-coalition/image-asset.png",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "type": "text",
-    "html": "<p>We created several :30, :15, and :06 second commercials to run on donated media throughout the enrollment period. They were recorded in both spanish and english versions and helped us reach a ton more people.</p>",
-    "center": true
-   },
-   {
-    "type": "video",
-    "ratio": 1.7792,
-    "src": "//www.youtube.com/embed/tcxtUK5Ccfo?wmode=opaque&enablejsapi=1"
-   },
-   {
-    "type": "text",
-    "html": "<p><strong>THIS IS THE COVERAGE COALITION WEBSITE WHERE WE GAVE OUR BRIEF TO PEOPLE TO JOIN US. WE ALSO COLLECTED STATS AND ALL THE COLLECTIVE IMAGERY WE CREATED FOR THE CAMPAIGN.</strong></p>",
-    "center": true
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/coverage-coalition/cc-website-home-v23.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>AGENCY: Barton F Graf</p><p>DESIGNERS: ELENA WOZNICK, COREY THOMAS, CHRIS KELLEY, ROGER BOVA</p><p>CD'S: BRAD PHIFER, ZOE KESSLER</p><p>ACCOUNT: KATE CALLANDER </p><p>STRATEGY: LYNN CHU, AMANDA PERRING</p><p>WEBSITE DEVELOPMENT: OWEN WEEKS</p>",
-    "center": true
-   }
-  ]
- },
- {
-  "slug": "hbo",
-  "title": "HBO",
-  "content": [
-   {
-    "type": "text",
-    "html": "<h1>HBO: DOCTOR COMMENTARIES</h1><p>The more we talk about mental illness, the less stigmatized it becomes and the easier it is for people to get the help they need. In this campaign, I worked with the HBO team at Wieden + Kennedy NY to destigmatize mental illness by looking at themes portrayed in HBO shows.  In partnership with mental health awareness organization, NAMI, we're able to offer help to those who need it and show that HBO is an ally to all those struggling from mental illness.</p><p>In Doctor Commentaries, we interviewed a cognitive behavioral psychologist, Dr. Ali Mattu, to break down themes of mental illness in HBO programming. These films are those interviews. </p>",
-    "center": true
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/367321933?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "text",
-    "html": "<p>This sizzle film was developed by the internal HBO team but it’s a good explanation of the idea.</p><p><strong>Doctor Commentaries are below:</strong></p>",
-    "center": true
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/367316057?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/367316158?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/367312895?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/368578910?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/380681330?app_id=122963"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/380681154?app_id=122963"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/367315581?app_id=122963&wmode=opaque"
-   },
-   {
-    "type": "hr"
-   },
-   {
-    "type": "video",
-    "ratio": 1.775,
-    "src": "https://player.vimeo.com/video/380678469?app_id=122963"
-   },
-   {
-    "type": "text",
-    "html": "<p>BELOW IS SOME OF THE PRESS WE RECEIVED ABOUT THE PROJECT</p>",
-    "center": true
-   },
-   {
-    "type": "hr"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hbo/image-asset.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "hr"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hbo/image-asset-2.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "hr"
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hbo/image-asset-3.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>CREDITS: </p><p>AGENCY: Wieden + Kennedy NY</p><p>CD’s: Jaclyn Crowley / Sean Mclaughlin</p><p>Creatives: <a href=\"https://cargocollective.com/willbinder/Will-Binder-Copywriter\" target=\"_blank\" rel=\"noopener\">Will Binder</a> /<a href=\"http://www.blair-warren.com/about\" target=\"_blank\" rel=\"noopener\"> Blair Warren</a> / Zoe Kessler</p><p>Sr. Producer: Kim Edwards</p><p>Director: Joint productions / Jihye Ku</p><p>Editors: final cut editorial / Ashley Kreamer / Michael Dart Wadsworth / Chris Rizzo</p><p>Mix: Significant others / Terressa Tate</p>",
-    "center": false
-   }
-  ]
- },
- {
-  "slug": "supercell",
-  "title": "Supercell",
-  "content": [
-   {
-    "type": "text",
-    "html": "<p>AGENCY: Barton F Graf</p><p>Lonely At the Top:</p><p>partner: Molly Wilkof</p><p>CD: Ian Reichenthal</p><p>The Tale of the Goblin Wizard</p><p>CD partner: Avi Baliga</p><p>Creatives: Lucas Tristao, Mike Lomanto</p><p>Star Level: </p><p>CD partner: Avi Baliga</p><p>creatives: Lucas Tristao, Jake Tannery, Owen Weeks, Corey Thomas</p><p>Clan Wars: </p><p>CD Partner: Avi Baliga</p><p>creatives: Lucas Tristao, Mike Devine</p><p>Clan War Leagues:</p><p>Creatives &amp; CD’s: Me and Avi Baliga</p>",
-    "center": false
-   },
-   {
-    "type": "video",
-    "src": "https://player.vimeo.com/video/221592060?wmode=opaque&api=1",
-    "ratio": 1.7778,
-    "caption": "It's Lonely at the Top"
-   },
-   {
-    "type": "video",
-    "src": "https://player.vimeo.com/video/409912541?app_id=122963&wmode=opaque",
-    "ratio": 1.775,
-    "caption": "TheTaleoftheGoblinWizard"
-   },
-   {
-    "type": "video",
-    "src": "https://player.vimeo.com/video/304496419?app_id=122963&wmode=opaque",
-    "ratio": 1.7778,
-    "caption": "Clash Royale: Star Level"
-   },
-   {
-    "type": "video",
-    "src": "https://player.vimeo.com/video/267690883?app_id=122963&wmode=opaque",
-    "ratio": 1.7778,
-    "caption": "CLASH ROYALE \"Dramatic Approach\""
-   },
-   {
-    "type": "video",
-    "src": "https://player.vimeo.com/video/298180352?app_id=122963&wmode=opaque",
-    "ratio": 1.7778,
-    "caption": "EIGHT MICE BLENDER"
-   }
-  ]
- },
- {
-  "slug": "hinge",
-  "title": "Hinge",
-  "content": [
-   {
-    "type": "text",
-    "html": "<h1>HINGE: SHARE SOMETHING REAL, CONTEXTUAL OOH</h1>",
-    "center": true
-   },
-   {
-    "type": "text",
-    "html": "<p>The dating app world can be brutal, and in an age where we're all making really informed decisions, where we research the best taco for 3 hours before we decide where to go, we are still so frivolous on dating apps, judging people only by how they look and swiping past people that could be someone we'd like to meet. Enter: Hinge. Hinge is where people are more themselves than anywhere else. They've rebuilt their app so people are prompted to reveal a bit more about themselves in order to find something real. </p><p>Hinge's passion for enabling people to find something real inspired us to write nine original stories using actual prompts available on their app. We hope that those who are feeling a little down about the dating app world will find a new sense of optimism and look forward to dating again. </p><p><br></p><p>Featured in: <a href=\"http://www.adweek.com/creativity/hinge-tells-charming-dating-stories-in-long-copy-site-specific-ads-in-nyc/\" target=\"_blank\" rel=\"noopener\">Adweek</a>, <a href=\"https://www.campaignlive.com/article/why-dating-app-went-out-of-home-search-better-connections/1447760\" target=\"_blank\" rel=\"noopener\">Campaign Mag</a>, <a href=\"http://blog.globalwebindex.net/marketing/campaign-of-the-month-hinge/?utm_content=62235549&amp;utm_medium=social&amp;utm_source=twitter\" target=\"_blank\" rel=\"noopener\">Global Web Index</a>: Campaign of the Month</p><p>We were also interviewed by the <a href=\"http://adweek.libsyn.com/58-secrets-of-modern-storytelling\" target=\"_blank\" rel=\"noopener\">Adweek Podcast.</a> </p>",
-    "center": false
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-a-7ave.png",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/image-asset.jpeg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-bk-206-9n15st-brooklyn-p-r2.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-4.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-n14-berry-nysobk215-9fthx19ftw-2-p-r3.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-1.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-phonebooth-37x77-pukashellupdate-rf.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "row",
-    "cols": [
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/hinge/hinge-phonebooth-50x26-ferryupdate-rf.jpg",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     },
-     {
-      "span": 6,
-      "items": [
-       {
-        "type": "image",
-        "images": [
-         {
-          "src": "media/hinge/hinge-wildposting-48wx72h-p-r4d2.jpg",
-          "alt": ""
-         }
-        ],
-        "caption": ""
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "type": "image",
-    "images": [
-     {
-      "src": "media/hinge/hinge-wildposting-48wx72h-p-r32.jpg",
-      "alt": ""
-     }
-    ],
-    "caption": ""
-   },
-   {
-    "type": "text",
-    "html": "<p><strong>We also developed a brand book for Hinge that served as kind of a north star for us throughout the campaign process. (click to read)</strong></p>",
-    "center": false
-   },
-   {
-    "type": "gallery",
-    "images": [
-     {
-      "src": "media/hinge/1-page-01.jpg",
-      "alt": "1_Page_01.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-03.jpg",
-      "alt": "1_Page_03.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-04.jpg",
-      "alt": "1_Page_04.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-05.jpg",
-      "alt": "1_Page_05.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-06.jpg",
-      "alt": "1_Page_06.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-07.jpg",
-      "alt": "1_Page_07.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-08.jpg",
-      "alt": "1_Page_08.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-09.jpg",
-      "alt": "1_Page_09.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-10.jpg",
-      "alt": "1_Page_10.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-11.jpg",
-      "alt": "1_Page_11.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-12.jpg",
-      "alt": "1_Page_12.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-13.jpg",
-      "alt": "1_Page_13.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-14.jpg",
-      "alt": "1_Page_14.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-15.jpg",
-      "alt": "1_Page_15.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-16.jpg",
-      "alt": "1_Page_16.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-17.jpg",
-      "alt": "1_Page_17.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-18.jpg",
-      "alt": "1_Page_18.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-19.jpg",
-      "alt": "1_Page_19.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-20.jpg",
-      "alt": "1_Page_20.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-21.jpg",
-      "alt": "1_Page_21.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-22.jpg",
-      "alt": "1_Page_22.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-23.jpg",
-      "alt": "1_Page_23.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-24.jpg",
-      "alt": "1_Page_24.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-25.jpg",
-      "alt": "1_Page_25.jpg"
-     },
-     {
-      "src": "media/hinge/1-page-28.jpg",
-      "alt": "1_Page_28.jpg"
-     }
-    ]
-   },
-   {
-    "type": "text",
-    "html": "<p>AGENCY: Barton F Graf</p><p>CD's: Matt Moore and Jonathan Vingiano</p><p>CW/Partner: Molly Wilkof</p><p>Designers: Chris Kelley and Roger Bova</p>",
     "center": true
    }
   ]

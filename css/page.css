@@ -26,7 +26,7 @@ header {
   background: linear-gradient(#000 60%, rgba(0,0,0,0));
 }
 header a { color: var(--fg); text-decoration: none; }
-.name { font-weight: 700; font-size: 20px; letter-spacing: .02em; }
+.name { font-weight: 700; font-size: 20px; letter-spacing: .14em; text-transform: uppercase; }
 nav { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 14px; }  /* links stacked under the name */
 nav a { opacity: .7; transition: opacity .2s; }
 nav a:hover, nav a[aria-current="page"] { opacity: 1; }

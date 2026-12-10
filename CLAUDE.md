@@ -17,7 +17,7 @@ language and show them in the preview before calling something done.
   anything else → `media/covers/<slug><ext>`.
   The same list also builds the "All projects" grid (button bottom right; the
   chosen view is remembered for the visit via sessionStorage).
-- Header on every page: name centred, links stacked under it.
+- Header on every page: name centred in caps, links stacked under it.
 - `project.html?p=<slug>` — one template for every project page, filled by
   `js/page.js` from `data/projects.js` (`window.PROJECT_PAGES`, order = prev/next).
 - `about.html` → `data/about.js`, same renderer.
