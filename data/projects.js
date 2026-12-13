@@ -1070,6 +1070,11 @@ window.PROJECT_PAGES = [
     "type": "video",
     "src": "https://player.vimeo.com/video/1222141747",
     "ratio": 1.7778
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>Meta Team: Andy Carrigan, Sean McLaughlin<br>Director: Stefanie Soho, Smuggler<br>Editor: Ben Jordan, Work Editorial<br>Color: Mikey Rossiter, Rare Medium</p>"
    }
   ]
  },
