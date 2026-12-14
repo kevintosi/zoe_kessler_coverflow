@@ -15,6 +15,8 @@ language and show them in the preview before calling something done.
   `[title, '/slug', 'original-filename.ext']`. Only the third item's extension is
   used: `.gif` → the cover is `media/covers/<slug>.mp4` + `<slug>.jpg` poster;
   anything else → `media/covers/<slug><ext>`.
+  A 4th item lists the project's types for the filters at bottom left (`film social ooh nontrad`,
+  space-separated: Film & TV, Social, Out of home, Non-traditional; labels in `CATS` further down).
   The same list also builds the "All projects" grid (button bottom right; the
   chosen view is remembered for the visit via sessionStorage).
 - Header on every page: name centred in caps, links stacked under it.

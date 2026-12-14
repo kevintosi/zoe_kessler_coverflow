@@ -285,3 +285,47 @@ body.grid-open header { background: linear-gradient(#000 75%, rgba(0,0,0,0)); }
   position: absolute; top: 14px; right: 18px; width: 44px; height: 44px;
   font-size: 34px; line-height: 1; color: #fff; background: none; border: 0; cursor: pointer;
 }
+
+/* ---------- homepage: filter by type (bottom left, stacked like the header links) ---------- */
+.filters {
+  position: fixed; left: clamp(16px, 4vw, 48px); bottom: 22px; z-index: 12;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 1px;
+  padding: 6px 0; border-radius: 12px; transition: background .3s, padding .3s;
+}
+.filters button {
+  display: inline-flex; align-items: center; gap: 4px; position: relative;
+  padding: 3px 0 3px 16px; border: 0; background: none; cursor: pointer;
+  color: var(--fg); opacity: .5; transition: opacity .2s;
+  font: 600 13px/1.25 Manrope, system-ui, sans-serif; letter-spacing: .02em;
+}
+.filters button:hover { opacity: .85; }
+.filters button[aria-pressed="true"] { opacity: 1; }
+/* a small bar marks the chosen type */
+.filters button::before {
+  content: ""; position: absolute; left: 0; top: 50%; width: 9px; height: 2px; margin-top: -1px;
+  background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .25s;
+}
+.filters button[aria-pressed="true"]::before { transform: scaleX(1); }
+.filters sup { font-size: 9px; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+.filters button:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; border-radius: 4px; }
+body.grid-open .filters { background: rgba(0,0,0,.72); padding: 8px 14px 8px 12px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+/* switching type: the flow and grid settle back in */
+@keyframes refilter { from { opacity: 0; transform: translateY(14px); } }
+.track.refilter { animation: refilter .45s cubic-bezier(.2,.8,.2,1); }
+.grid.refilter .tile:not([hidden]) { animation: tile-in .6s cubic-bezier(.2,.8,.2,1) backwards; animation-delay: calc(var(--i, 0) * 40ms); }
+.tile[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .track.refilter, .grid.refilter .tile { animation: none; } }
+@media (max-width: 640px) {
+  /* phones: one swipeable row, centred above the "All projects" button */
+  .filters {
+    left: 0; right: 0; bottom: 104px; padding: 0 16px;
+    flex-direction: row; gap: 14px; overflow-x: auto; scrollbar-width: none;
+    justify-content: safe center;
+  }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters button { flex: none; padding: 6px 0; font-size: 12px; letter-spacing: 0; }
+  .filters sup { display: none; }   /* no counts on phones, so all five fit */
+  .filters button::before { left: 0; right: 0; top: auto; bottom: 0; width: auto; height: 2px; }
+  body.grid-open .filters { bottom: 62px; padding: 8px 16px; border-radius: 0; }
+  body.grid-open .grid-view { padding-bottom: 140px; }
+}
