@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261214b">
+<link rel="stylesheet" href="css/coverflow.css?v=20261214c">
 </head>
 <body>
 
@@ -42,7 +42,7 @@
 <div class="caption" aria-live="polite">
   <h2 id="title"></h2>
   <div class="count" id="count"></div>
-  <div class="hint">Drag, scroll or use ← → &nbsp;·&nbsp; click the centre cover to open</div>
+  <div class="hint">Drag, scroll or use ← → &nbsp;·&nbsp; click the center cover to open</div>
 </div>
 
 <input class="scrub" id="scrub" type="range" min="0" step="1" aria-label="Scrub through projects">
@@ -60,7 +60,7 @@
   <button class="reel-close" aria-label="Close the reel">&times;</button>
 </div>
 
-<script src="js/coverflow.js?v=20261214b"></script>
+<script src="js/coverflow.js?v=20261214c"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -185,7 +185,10 @@ const ICON_FLOW = '<svg viewBox="0 0 14 14" aria-hidden="true"><rect x="4" y="2"
 function setView(grid) {
   document.body.classList.toggle('grid-open', grid);
   toggle.setAttribute('aria-pressed', grid);
-  toggle.innerHTML = grid ? `${ICON_FLOW} Cover flow` : `${ICON_GRID} All projects`;
+  // icon only: boxes for the grid, the cover-flow shape to go back (name kept for screen readers)
+  toggle.innerHTML = grid ? ICON_FLOW : ICON_GRID;
+  toggle.title = grid ? "Cover flow" : "All projects";
+  toggle.setAttribute("aria-label", toggle.title);
   sessionStorage.setItem('homeView', grid ? 'grid' : 'flow');   // remembered while browsing the site
 }
 toggle.addEventListener('click', () => setView(!document.body.classList.contains('grid-open')));
