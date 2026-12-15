@@ -88,3 +88,8 @@ Each page is `{ slug, title, content: [...] }`; blocks:
   No title or number shows under it (`bare: true`), and projects count 01–16 without it.
 - `footage/` (not published, in .gitignore) holds full-quality films the owner downloaded
   from Vimeo for cutting the reel. Rebuilding the reel needs those files on this Mac.
+
+## Visitor stats
+- GoatCounter (no cookies) counts visits: dashboard at zoekessler.goatcounter.com (owner's
+  account). Every page has its script line just before `</body>`; add it to any new page.
+  Visits from localhost/the preview aren't counted.
