@@ -20,13 +20,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/page.css?v=20261214c">
-<link rel="stylesheet" href="css/about.css?v=20261214c">
+<link rel="stylesheet" href="css/page.css?v=20261215a">
+<link rel="stylesheet" href="css/about.css?v=20261215a">
 </head>
 <body data-page="about">
 
 <header>
-  <a class="name" id="nameLink" href="index.html">Zoe Kessler</a>
+  <a class="name" id="nameLink" href="index.html#reel">Zoe Kessler</a>
   <nav>
     <a href="index.html" id="workLink">Work</a>
     <a href="art.html" id="artLink">Non-Work Work</a>
@@ -138,7 +138,7 @@
 // Coming from the cover flow (about.html#slug) → header links return to that spot
 const from = location.hash.slice(1);
 if (from) {
-  ['workLink', 'nameLink'].forEach(id => document.getElementById(id).href = `index.html#${from}`);
+  ['workLink'].forEach(id => document.getElementById(id).href = `index.html#${from}`);
   document.getElementById('artLink').href = `art.html#${from}`;
 }
 </script>

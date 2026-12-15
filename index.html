@@ -20,12 +20,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261214c">
+<link rel="stylesheet" href="css/coverflow.css?v=20261215a">
 </head>
 <body>
 
 <header>
-  <a class="name" href="index.html" onclick="event.preventDefault()">Zoe Kessler</a>
+  <a class="name" id="nameLink" href="index.html#reel">Zoe Kessler</a>
   <nav>
     <a href="art.html" id="artLink">Non-Work Work</a>
     <a href="about.html" id="aboutLink">About</a>
@@ -60,7 +60,7 @@
   <button class="reel-close" aria-label="Close the reel">&times;</button>
 </div>
 
-<script src="js/coverflow.js?v=20261214c"></script>
+<script src="js/coverflow.js?v=20261215a"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -193,7 +193,10 @@ function setView(grid) {
 }
 toggle.addEventListener('click', () => setView(!document.body.classList.contains('grid-open')));
 addEventListener('keydown', e => { if (e.key === 'Escape') setView(false); });
-setView(sessionStorage.getItem('homeView') === 'grid');
+// clicking the name (index.html#reel) always starts fresh: cover flow, all work, the reel
+const fresh = location.hash === '#reel';
+if (fresh) history.replaceState(null, '', location.pathname);
+setView(!fresh && sessionStorage.getItem('homeView') === 'grid');
 
 /* ---------- filter by type (bottom left): All / Film & TV / Social / … ----------
    Each project's types are the last item of its row in the list above. */
@@ -228,7 +231,15 @@ function setFilter(cat, animate) {
 // coming back from a project that isn't in the remembered type shows all work again
 const savedCat = sessionStorage.getItem('homeFilter') || 'all';
 const backTo = flowItems[startAt];
-setFilter(location.hash && backTo.tags && !backTo.tags.includes(savedCat) ? 'all' : savedCat);
+setFilter(fresh ? 'all' : location.hash && backTo.tags && !backTo.tags.includes(savedCat) ? 'all' : savedCat);
+// on the homepage itself the name resets in place
+document.getElementById('nameLink').addEventListener('click', e => {
+  e.preventDefault();
+  setView(false);
+  setFilter('all', true);
+  flow.goToIndex(0);
+  window.scrollTo(0, 0);
+});
 </script>
 </body>
 </html>

@@ -19,7 +19,8 @@ language and show them in the preview before calling something done.
   space-separated: Film & TV, Social, Out of home, Non-traditional; labels in `CATS` further down).
   The same list also builds the "All projects" grid (button bottom right; the
   chosen view is remembered for the visit via sessionStorage).
-- Header on every page: name centred in caps, links stacked under it.
+- Header on every page: name centred in caps, links stacked under it. Clicking the name
+  always goes back to the reel (cover flow, All work); the "Work" link returns to the last project.
 - `project.html?p=<slug>` — one template for every project page, filled by
   `js/page.js` from `data/projects.js` (`window.PROJECT_PAGES`, order = prev/next).
 - `about.html` — hand-written layout (styles in `css/about.css`): photo booth

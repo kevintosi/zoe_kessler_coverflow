@@ -116,7 +116,7 @@
   if (!isAbout) {
     $('count').textContent = `${String(i + 1).padStart(2, '0')} / ${String(N).padStart(2, '0')}`;
     // Back to the cover flow with this project centred; About / art remember it too
-    ['back', 'workLink', 'nameLink'].forEach(id => $(id).href = `index.html#${page.slug}`);
+    ['back', 'workLink'].forEach(id => $(id).href = `index.html#${page.slug}`);
     $('aboutLink').href = `about.html#${page.slug}`;
     $('artLink').href = `art.html#${page.slug}`;
     const prev = pages[(i - 1 + N) % N], next = pages[(i + 1) % N];
@@ -130,7 +130,7 @@
     // Coming from the cover flow (about.html#slug) -> header links return to that spot
     const from = location.hash.slice(1);
     if (from) {
-      ['workLink', 'nameLink'].forEach(id => $(id).href = `index.html#${from}`);
+      ['workLink'].forEach(id => $(id).href = `index.html#${from}`);
       if ($('aboutLink')) $('aboutLink').href = `about.html#${from}`;
       if ($('artLink')) $('artLink').href = `art.html#${from}`;
     }

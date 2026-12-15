@@ -20,12 +20,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261214c">
+<link rel="stylesheet" href="css/coverflow.css?v=20261215a">
 </head>
 <body class="art">
 
 <header>
-  <a class="name" id="nameLink" href="index.html">Zoe Kessler</a>
+  <a class="name" id="nameLink" href="index.html#reel">Zoe Kessler</a>
   <nav>
     <a href="index.html" id="workLink">Work</a>
     <a href="art.html" aria-current="page">Non-Work Work</a>
@@ -54,8 +54,8 @@
   <button class="arrow next lb-next" aria-label="Next piece">&#8250;</button>
 </div>
 
-<script src="data/art.js?v=20261214c"></script>
-<script src="js/coverflow.js?v=20261214c"></script>
+<script src="data/art.js?v=20261215a"></script>
+<script src="js/coverflow.js?v=20261215a"></script>
 <script>
 /* The pieces come from data/art.js (every gallery and image on the page, in order).
    To add, remove or reorder art, edit that file. */
@@ -97,7 +97,7 @@ addEventListener('keydown', e => {
 // Coming from the cover flow (art.html#slug) → header links return to that spot
 const from = location.hash.slice(1);
 if (from) {
-  ['workLink', 'nameLink'].forEach(id => document.getElementById(id).href = `index.html#${from}`);
+  ['workLink'].forEach(id => document.getElementById(id).href = `index.html#${from}`);
   document.getElementById('aboutLink').href = `about.html#${from}`;
 }
 </script>
