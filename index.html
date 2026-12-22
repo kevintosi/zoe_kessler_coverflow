@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261222g">
+<link rel="stylesheet" href="css/coverflow.css?v=20261222i">
 </head>
 <body>
 
@@ -56,11 +56,11 @@
 <nav class="filters" id="filters" aria-label="Show work by type"></nav>
 
 <div class="reel-view" id="reelView" hidden aria-label="Reel">
-  <video id="reelVideo" src="media/covers/reel.mp4?v=7" poster="media/covers/reel.jpg?v=7" muted loop playsinline controls preload="none"></video>
+  <video id="reelVideo" src="media/covers/reel.mp4?v=9" poster="media/covers/reel.jpg?v=9" muted loop playsinline controls preload="none"></video>
   <button class="reel-close" aria-label="Close the reel">&times;</button>
 </div>
 
-<script src="js/coverflow.js?v=20261222g"></script>
+<script src="js/coverflow.js?v=20261222i"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -81,14 +81,15 @@ const projects = [
   ['KONG for a Cause',                '/kong-for-a-cause',          'cover.gif', 'nontrad'],
   ['Instagram Teen Accounts',         '/instagram-teen-accounts',   'cover.gif', 'film'],
   ['Facebook Portal',                 '/facebook-portal',           'cover.gif', 'film'],
-  ['Discover',                        '/discover-turtle',           'cover.gif', 'film'],
+  // hidden for now (also "hidden" in data/projects.js, and commented out in tools/reel.txt):
+  // ['Discover',                        '/discover-turtle',           'cover.gif', 'film'],
   ['Little Caesars',                  '/little-caesars',            'cover.gif', 'film'],
   ["Bob's Discount Furniture",        '/bobs-discount-furniture',   'cover.gif', 'film'],
   ['Uber: Get your ride right',       '/uber-get-your-ride-right',  '1667849088470-QYABMYHG0A1Q8ID7CGNU/clip_AdobeExpress.gif', 'film ooh'],
   ['VW Atlas',                        '/pagevw',                    '1772472649995-F3WXGWKWJ1YXE3HA6S3E/chrome-capture-2026-3-2+%281%29.gif', 'film'],
   ['VW Tiguan',                       '/vw-tiguan',                 '951ab766-74f9-4e60-a1b9-ef12b83971dc/chrome-capture-2025-6-18.gif', 'film'],
   ['Kraft Singles',                   '/kraft-singles',             '1713542447483-98NIXQCVW3TNUHMFKT78/chrome-capture-2024-3-19.gif', 'social nontrad'],
-  ['Kraft Mac & Cheese: March Sadness', '/kraft-march-sadness',     'cover.jpg', 'social nontrad'],
+  ['Kraft Mac & Cheese: March Sadness', '/kraft-march-sadness',     'cover.gif', 'social nontrad'],
   ['NY Lottery: Lotto',               '/lottery-lotto',             '1527187943344-EJXVYZFXF55G9L8B8LEK/bathgif.gif', 'film social ooh'],
   ['Velveeta',                        '/velveeta',                  '1675447706657-243OTYOT13O55TKXR9KW/vel_AdobeExpress.gif', 'nontrad'],
   ['Dentyne Ice: Flaunt Your Breath', '/dentyne',                   '1455813411813-5PS43PC1M7V8Q2NDPVJZ/Screen+Shot+2016-02-18+at+11.32.38+AM.png', 'film social'],
@@ -110,7 +111,7 @@ const projects = [
 // (cut list: tools/reel.txt; rebuild with tools/make_reel.swift). It is not in the grid.
 const reel = {
   title: 'The Reel', slug: 'reel', reel: true, bare: true,
-  video: 'media/covers/reel.mp4?v=7', img: 'media/covers/reel.jpg?v=7',
+  video: 'media/covers/reel.mp4?v=9', img: 'media/covers/reel.jpg?v=9',
   overlay: '<span class="reel-name">Zoe Kessler</span>' +
            '<span class="reel-role">Executive Creative Director</span>',
 };

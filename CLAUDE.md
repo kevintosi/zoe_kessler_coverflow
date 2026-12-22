@@ -50,6 +50,11 @@ Each page is `{ slug, title, content: [...] }`; blocks:
 3. Add a row to the `projects` array in `index.html` where it should sit in the flow.
 4. Check it in the preview: homepage cover, project page, prev/next links.
 
+## Hiding a project
+Comment out its row in `index.html`, add `"hidden": true` to its page in `data/projects.js`, and comment
+out its shots in `tools/reel.txt` (then rebuild the reel). Undo all three to bring it back.
+Hidden now: Discover (`discover-turtle`), since Dec 2026.
+
 ## Publishing (live site)
 - GitHub repo `kevintosi/zoe_kessler_coverflow`, branch `main`, is served by
   GitHub Pages at **zoe-kessler.com** (DNS points there; `CNAME` file). Pushing

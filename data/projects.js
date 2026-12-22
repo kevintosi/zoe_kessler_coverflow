@@ -1374,6 +1374,7 @@ window.PROJECT_PAGES = [
  {
   "slug": "discover-turtle",
   "title": "Discover",
+  "hidden": true,
   "content": [
    {
     "type": "text",
@@ -1884,6 +1885,13 @@ window.PROJECT_PAGES = [
       "alt": "The Kraft Macaroni & Cheese basketbawl edition box, with a frowning noodle, next to a blue basketball and a box of tissues. Out of stock in 8 minutes, covered by 170+ media outlets, comfort level 100% sad"
      }
     ]
+   },
+   {
+    "type": "video",
+    "src": "media/kraft-march-sadness/teaser.mp4",
+    "ratio": 1.7778,
+    "caption": "Teaser :15",
+    "poster": "media/kraft-march-sadness/teaser.jpg"
    },
    {
     "type": "text",

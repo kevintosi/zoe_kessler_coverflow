@@ -5,7 +5,7 @@
 (function () {
   const kind = document.body.dataset.page;               // 'about' | 'art' | undefined
   const isAbout = !!kind;                                 // a standalone page, not a project
-  const pages = window.PROJECT_PAGES || [];
+  const pages = (window.PROJECT_PAGES || []).filter(p => !p.hidden);   // "hidden": true takes a project off the site
   const N = pages.length;
   let i = -1, page;
   if (isAbout) {
