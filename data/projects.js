@@ -1058,6 +1058,35 @@ window.PROJECT_PAGES = [
   ]
  },
  {
+  "slug": "kong-for-a-cause",
+  "title": "KONG for a Cause",
+  "content": [
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>The story of how a German Shepherd and a VW Bus inspired an iconic dog toy named KONG.</p><p>Turns out Germans have always had a thing for quality engineering.</p>"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/1080954463",
+    "ratio": 1.4366,
+    "caption": "The Joe Markham Documentary"
+   },
+   {
+    "type": "video",
+    "src": "media/kong-for-a-cause/kong-30.mp4",
+    "ratio": 1.7778,
+    "caption": "KONG :30",
+    "poster": "media/kong-for-a-cause/kong-30.jpg"
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>ECD: Zoe Kessler</p><p>ACD: <a href=\"https://lukas-pearson.squarespace.com/\" target=\"_blank\" rel=\"noopener\">Lukas Pearson</a></p><p>ACD: <a href=\"https://katyanaoneill.cargo.site/\" target=\"_blank\" rel=\"noopener\">Katyana O’Neill</a></p><p>AD: <a href=\"https://www.tessaconti.com/\" target=\"_blank\" rel=\"noopener\">Tessa Conti</a></p><p>CW: <a href=\"https://www.sofiasolimando.com/vwxkong\" target=\"_blank\" rel=\"noopener\">Sofia Solimando</a></p>"
+   }
+  ]
+ },
+ {
   "slug": "instagram-teen-accounts",
   "title": "Instagram Teen Accounts",
   "content": [
