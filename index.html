@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261215a">
+<link rel="stylesheet" href="css/coverflow.css?v=20261222a">
 </head>
 <body>
 
@@ -60,7 +60,7 @@
   <button class="reel-close" aria-label="Close the reel">&times;</button>
 </div>
 
-<script src="js/coverflow.js?v=20261215a"></script>
+<script src="js/coverflow.js?v=20261222a"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -201,6 +201,19 @@ setView(!fresh && sessionStorage.getItem('homeView') === 'grid');
 /* ---------- filter by type (bottom left): All / Film & TV / Social / … ----------
    Each project's types are the last item of its row in the list above. */
 const CATS = [['all', 'All work'], ['film', 'Film & TV'], ['social', 'Social'], ['ooh', 'Out of home'], ['nontrad', 'Non-traditional']];
+// A type can have its own running order (slugs, first to last). Types not listed here, and any
+// project left out of a list, follow the main order in the projects list above.
+const CAT_ORDER = {
+  social: ['coverage-coalition', 'kraft-singles', 'supercell', 'lottery-lotto', 'uber-reserve-the-getaway', 'hbo', 'dentyne'],
+  ooh: ['hinge'],
+};
+// indexes into the projects list, in the order this type shows them
+function inOrder(cat) {
+  const list = projects.map((_, i) => i).filter(i => cat === 'all' || projects[i].tags.includes(cat));
+  const order = CAT_ORDER[cat] || [];
+  const rank = i => { const k = order.indexOf(projects[i].slug); return k < 0 ? order.length : k; };
+  return list.sort((a, b) => rank(a) - rank(b));
+}
 const filtersEl = document.getElementById('filters');
 const tiles = [...gridEl.children];
 const stageTrack = document.getElementById('track');
@@ -217,13 +230,16 @@ function replay(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.cla
 function setFilter(cat, animate) {
   filtersEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === cat));
   // cover flow: "All work" keeps the reel up front; a type shows just those projects
-  flow.show(cat === 'all' ? [] : flowItems.map((p, i) => p.tags && p.tags.includes(cat) ? i : -1).filter(i => i >= 0));
-  // grid: hide the rest and renumber
-  let n = 0;
-  tiles.forEach((t, i) => {
-    const on = cat === 'all' || projects[i].tags.includes(cat);
-    t.hidden = !on;
-    if (on) { t.style.setProperty('--i', n); t.querySelector('.n').textContent = String(++n).padStart(2, '0'); }
+  const list = inOrder(cat);
+  flow.show(cat === 'all' ? [] : list.map(i => flowItems.indexOf(projects[i])), animate && cat !== 'all');   // picking a type opens on its first project
+  // grid: hide the rest, then reorder and renumber
+  tiles.forEach(t => { t.hidden = true; });
+  list.forEach((i, n) => {
+    const t = tiles[i];
+    t.hidden = false;
+    t.style.setProperty('--i', n);
+    t.querySelector('.n').textContent = String(n + 1).padStart(2, '0');
+    gridEl.appendChild(t);
   });
   if (animate) { replay(stageTrack, 'refilter'); if (document.body.classList.contains('grid-open')) replay(gridEl, 'refilter'); }
   sessionStorage.setItem('homeFilter', cat);

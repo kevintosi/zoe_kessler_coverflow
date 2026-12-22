@@ -209,7 +209,7 @@ function coverFlow({ items, fit = false, open, paused = () => false, start = 0 }
   window.addEventListener('resize', () => { measure(); render(); });
 
   /* ---------- show only some items (category filters) ---------- */
-  function show(list) {
+  function show(list, fromStart) {
     const keep = vis[current()];
     vis = list.length ? list.slice() : items.map((_, i) => i);
     N = vis.length; loop = N > 6;
@@ -219,7 +219,7 @@ function coverFlow({ items, fit = false, open, paused = () => false, start = 0 }
       if (!on && videos[i]) { videos[i].pause(); videos[i]._on = false; }
     });
     scrub.max = N - 1;
-    const k = vis.indexOf(keep);
+    const k = fromStart ? 0 : vis.indexOf(keep);
     pos = target = k >= 0 ? k : 0;
     lastIdx = -1;
     measure(); render();
