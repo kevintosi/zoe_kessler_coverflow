@@ -247,7 +247,7 @@ window.PROJECT_PAGES = [
         "type": "video",
         "src": "https://www.youtube.com/embed/l4zpRtXnxlk",
         "ratio": 1.7778,
-        "caption": "The Huntress · Mickael Illick @ Dummy Films"
+        "caption": "The Huntress · Michael Illick @ Dummy Films"
        }
       ]
      },
@@ -2230,7 +2230,7 @@ window.PROJECT_PAGES = [
    {
     "type": "text",
     "center": true,
-    "html": "<p>CW: Molly Wilkof</p><p>Director: Aaron Stoller</p><p>OOH/Print: Sherman Winfield</p>"
+    "html": "<p>CW: Molly Wilkof</p><p>AD: Zoe Kessler</p><p>CD: Grant Smith &amp; Mat Bisher</p><p>Director: Aaron Stoller</p><p>OOH/Print: Sherman Winfield</p>"
    }
   ]
  },
