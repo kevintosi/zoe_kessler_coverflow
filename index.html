@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261222l">
+<link rel="stylesheet" href="css/coverflow.css?v=20261222o">
 </head>
 <body>
 
@@ -56,11 +56,11 @@
 <nav class="filters" id="filters" aria-label="Show work by type"></nav>
 
 <div class="reel-view" id="reelView" hidden aria-label="Reel">
-  <video id="reelVideo" src="media/covers/reel.mp4?v=10" poster="media/covers/reel.jpg?v=10" muted loop playsinline controls preload="none"></video>
+  <video id="reelVideo" src="media/covers/reel.mp4?v=11" poster="media/covers/reel.jpg?v=11" muted loop playsinline controls preload="none"></video>
   <button class="reel-close" aria-label="Close the reel">&times;</button>
 </div>
 
-<script src="js/coverflow.js?v=20261222l"></script>
+<script src="js/coverflow.js?v=20261222o"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -71,6 +71,7 @@ const SITE = 'https://zoe-kessler.com';
 const projects = [
   ['Volkswagen Drivers Wanted',       '/volkswagen-drivers-wanted', '1771424575228-26PLUJJST32N5DNACD7M/chrome-capture-2026-2-18+%281%29.gif', 'film ooh'],
   ['Emerald Nuts: Yes Good',          '/yesgood',                   '1513966257740-DKRJUFHFOVGEMJ5O1D6G/2017-12-22+13_09_52.gif', 'film ooh nontrad'],
+  ['Emerald Nuts: Revue of Reviews',   '/revue-of-reviews',           'cover.gif', 'nontrad'],
   ["Welch's Grape Juice",             '/grapes',                    '1542743259669-IUHQHQFX5V2KLAJCA7DR/welchsgifwebsite.gif', 'film ooh'],
   ['Uber Teen Accounts',              '/uberteen',                  '1700059473189-JSW8Q87KGOJM27Q43U5W/gif+%281%29.gif', 'film'],
   ['Uber Reserve, The Getaway',       '/uber-reserve-the-getaway',  '1668789453288-L0CC169OYE3VN84K8U4G/sarah_new_AdobeExpress.gif', 'film social ooh'],
@@ -112,7 +113,7 @@ const projects = [
 // (cut list: tools/reel.txt; rebuild with tools/make_reel.swift). It is not in the grid.
 const reel = {
   title: 'The Reel', slug: 'reel', reel: true, bare: true,
-  video: 'media/covers/reel.mp4?v=10', img: 'media/covers/reel.jpg?v=10',
+  video: 'media/covers/reel.mp4?v=11', img: 'media/covers/reel.jpg?v=11',
   overlay: '<span class="reel-name">Zoe Kessler</span>' +
            '<span class="reel-role">Executive Creative Director</span>',
 };

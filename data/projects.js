@@ -189,6 +189,170 @@ window.PROJECT_PAGES = [
   ]
  },
  {
+  "slug": "revue-of-reviews",
+  "title": "Emerald Nuts: Revue of Reviews",
+  "content": [
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>We launched our Emerald Nuts campaign by taking real customer reviews and having artists interpret them in different ways.</p>"
+   },
+   {
+    "type": "video",
+    "src": "media/revue-of-reviews/my-boys.mp4",
+    "ratio": 1.7778,
+    "caption": "My Boys · Mike Warzin",
+    "poster": "media/revue-of-reviews/my-boys.jpg"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/212936937",
+    "ratio": 1.7778,
+    "caption": "Emerald Nights · Jack & Justin @ Gifted Youth"
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/jR4aliZs-Sk",
+        "ratio": 1.7778,
+        "caption": "The Spicier the Better · Cari Vander Yacht"
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/oxwWiC90Mio",
+        "ratio": 1.7778,
+        "caption": "Seriously Tasty · Georgia"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/l4zpRtXnxlk",
+        "ratio": 1.7778,
+        "caption": "The Huntress · Mickael Illick @ Dummy Films"
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/O4cOn24q79U",
+        "ratio": 1.7778,
+        "caption": "The Trendsetter · James Kerr"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/wxuyFG1d-W8",
+        "ratio": 1.7778,
+        "caption": "My Husband · Kelsey Dake"
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/KrcBXOi5rIk",
+        "ratio": 1.7778,
+        "caption": "The Gospel · Reed and Rader"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/lgnevxctU7g",
+        "ratio": 1.7778,
+        "caption": "Three-a-Days · Robin Eisenberg"
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/-zHwSmrkT4I",
+        "ratio": 1.7778,
+        "caption": "Father’s Day · Grindmother"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/4DBOggcyBMU",
+        "ratio": 1.7778,
+        "caption": "Taste the Dill · Tee Tones"
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "video",
+        "src": "https://www.youtube.com/embed/aOxA34kVaIo",
+        "ratio": 1.7778,
+        "caption": "Oh My · Tee Tones"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>CD’s: <a href=\"http://mattonlymoore.com/\" target=\"_blank\" rel=\"noopener\">Matt Moore</a> &amp; <a href=\"http://jonathanvingiano.com/\" target=\"_blank\" rel=\"noopener\">Jonathan Vingiano</a></p><p>Writer: <a href=\"http://www.mollymollymolly.com/\" target=\"_blank\" rel=\"noopener\">Molly Wilkof</a></p>"
+   }
+  ]
+ },
+ {
   "slug": "grapes",
   "title": "Welch's Grape Juice",
   "content": [

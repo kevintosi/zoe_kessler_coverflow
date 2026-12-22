@@ -1,7 +1,8 @@
 // Cuts a fast "rip reel" from the site's own media, using only macOS frameworks.
 //   swift tools/make_reel.swift tools/reel.txt media/covers/reel.mp4
 // The cut list (tools/reel.txt) has one shot per line:
-//   v <video path> <start seconds> <length seconds>   a slice of a clip
+//   v <video path> <start seconds> <length seconds> [zoom]   a slice of a clip;
+//       zoom (e.g. 1.36) crops away black bars built into a letterboxed film
 //   i <image path> <length seconds>                   a still, with a slow push-in
 // Lines starting with # are ignored. Every shot is cropped to fill 1280x720.
 import AVFoundation
@@ -65,11 +66,12 @@ for line in lines {
         gen.requestedTimeToleranceBefore = .zero; gen.requestedTimeToleranceAfter = .zero
         gen.maximumSize = CGSize(width: 1600, height: 1600)
         let n = max(1, Int((len * FPS).rounded()))
+        let zoom = p.count >= 5 ? (Double(p[4]) ?? 1.0) : 1.0
         var last: CGImage?
         for k in 0..<n {
             let t = CMTime(seconds: start + Double(k) / FPS, preferredTimescale: 600)
             if let img = try? gen.copyCGImage(at: t, actualTime: nil) { last = img }
-            if let img = last { emit(img, zoom: 1.0) }
+            if let img = last { emit(img, zoom: zoom) }
         }
         if last == nil { print("!! no frames from \(p[1])") }
     } else if p[0] == "i", p.count >= 3, let len = Double(p[2]),
