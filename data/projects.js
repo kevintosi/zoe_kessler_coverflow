@@ -1083,6 +1083,48 @@ window.PROJECT_PAGES = [
     "type": "text",
     "center": true,
     "html": "<p>ECD: Zoe Kessler</p><p>ACD: <a href=\"https://lukas-pearson.squarespace.com/\" target=\"_blank\" rel=\"noopener\">Lukas Pearson</a></p><p>ACD: <a href=\"https://katyanaoneill.cargo.site/\" target=\"_blank\" rel=\"noopener\">Katyana O’Neill</a></p><p>AD: <a href=\"https://www.tessaconti.com/\" target=\"_blank\" rel=\"noopener\">Tessa Conti</a></p><p>CW: <a href=\"https://www.sofiasolimando.com/vwxkong\" target=\"_blank\" rel=\"noopener\">Sofia Solimando</a></p>"
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/kong-for-a-cause/poster.jpg",
+          "alt": "Volkswagen print ad: a turquoise VW Bus and a German Shepherd. Headline: Germans have always had a thing for quality engineering"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "span": 6,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/kong-for-a-cause/packaging.jpg",
+          "alt": "The VW KONG for a Cause: a blue special edition dog toy in its packaging"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/kong-for-a-cause/dog-with-toy.jpg",
+      "alt": "German Shepherd with a paw on the VW KONG for a Cause package"
+     }
+    ]
    }
   ]
  },
@@ -1811,6 +1853,42 @@ window.PROJECT_PAGES = [
     "type": "text",
     "html": "<p>CCO: Julia Neumann</p><p>GCD: Zoe Kessler + Hunter Hampton</p><p>CD: Grace Martin</p><p>AD: Kelechi Mpamaugo</p><p>CW: Chris Chance</p>",
     "center": true
+   }
+  ]
+ },
+ {
+  "slug": "kraft-march-sadness",
+  "title": "Kraft Mac & Cheese: March Sadness",
+  "content": [
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>For every fan whose team gets knocked out of March Madness, we turned Kraft’s famous noodle smile upside down and made a limited-edition box of frowning mac &amp; cheese. Comfort food that’s down to frown with you.</p>"
+   },
+   {
+    "type": "video",
+    "src": "https://player.vimeo.com/video/749646259?h=5d142f3d8a",
+    "ratio": 1.7778,
+    "caption": "Case Study"
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>It sold out in 8 minutes and was picked up by more than 170 media outlets, including Good Morning America, ABC, NBC, Fox, Ad Age and Campaign US.</p>"
+   },
+   {
+    "type": "image",
+    "images": [
+     {
+      "src": "media/kraft-march-sadness/box.jpg",
+      "alt": "The Kraft Macaroni & Cheese basketbawl edition box, with a frowning noodle, next to a blue basketball and a box of tissues. Out of stock in 8 minutes, covered by 170+ media outlets, comfort level 100% sad"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>ECD: Zoe Kessler</p><p>CW: <a href=\"https://lukas-pearson.squarespace.com/\" target=\"_blank\" rel=\"noopener\">Lukas Pearson</a></p>"
    }
   ]
  },
