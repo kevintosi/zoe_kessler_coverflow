@@ -195,7 +195,7 @@ window.PROJECT_PAGES = [
    {
     "type": "text",
     "center": true,
-    "html": "<p>We launched our Emerald Nuts campaign by taking real customer reviews and having artists interpret them in different ways.</p>"
+    "html": "<p>We launched our Emerald Nuts campaign by taking real customer reviews and having artists interpret them in different ways. You can find all of the content at our <a href=\"https://revueofreviews.tumblr.com/\" target=\"_blank\" rel=\"noopener\">Revue of Reviews website.</a></p>"
    },
    {
     "type": "video",
