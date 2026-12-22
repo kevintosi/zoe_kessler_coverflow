@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/coverflow.css?v=20261222i">
+<link rel="stylesheet" href="css/coverflow.css?v=20261222l">
 </head>
 <body>
 
@@ -56,11 +56,11 @@
 <nav class="filters" id="filters" aria-label="Show work by type"></nav>
 
 <div class="reel-view" id="reelView" hidden aria-label="Reel">
-  <video id="reelVideo" src="media/covers/reel.mp4?v=9" poster="media/covers/reel.jpg?v=9" muted loop playsinline controls preload="none"></video>
+  <video id="reelVideo" src="media/covers/reel.mp4?v=10" poster="media/covers/reel.jpg?v=10" muted loop playsinline controls preload="none"></video>
   <button class="reel-close" aria-label="Close the reel">&times;</button>
 </div>
 
-<script src="js/coverflow.js?v=20261222i"></script>
+<script src="js/coverflow.js?v=20261222l"></script>
 <script>
 /* ------------------------------------------------------------------
    Projects — same order as the current zoe-kessler.com homepage.
@@ -91,6 +91,7 @@ const projects = [
   ['Kraft Singles',                   '/kraft-singles',             '1713542447483-98NIXQCVW3TNUHMFKT78/chrome-capture-2024-3-19.gif', 'social nontrad'],
   ['Kraft Mac & Cheese: March Sadness', '/kraft-march-sadness',     'cover.gif', 'social nontrad'],
   ['NY Lottery: Lotto',               '/lottery-lotto',             '1527187943344-EJXVYZFXF55G9L8B8LEK/bathgif.gif', 'film social ooh'],
+  ['NY Lottery: Scratch-Off Games',   '/lottery-scratch-off',        'cover.gif', 'film ooh'],
   ['Velveeta',                        '/velveeta',                  '1675447706657-243OTYOT13O55TKXR9KW/vel_AdobeExpress.gif', 'nontrad'],
   ['Dentyne Ice: Flaunt Your Breath', '/dentyne',                   '1455813411813-5PS43PC1M7V8Q2NDPVJZ/Screen+Shot+2016-02-18+at+11.32.38+AM.png', 'film social'],
 ].map(([title, path, img, tags]) => {
@@ -111,7 +112,7 @@ const projects = [
 // (cut list: tools/reel.txt; rebuild with tools/make_reel.swift). It is not in the grid.
 const reel = {
   title: 'The Reel', slug: 'reel', reel: true, bare: true,
-  video: 'media/covers/reel.mp4?v=9', img: 'media/covers/reel.jpg?v=9',
+  video: 'media/covers/reel.mp4?v=10', img: 'media/covers/reel.jpg?v=10',
   overlay: '<span class="reel-name">Zoe Kessler</span>' +
            '<span class="reel-role">Executive Creative Director</span>',
 };

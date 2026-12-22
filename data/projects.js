@@ -1896,7 +1896,7 @@ window.PROJECT_PAGES = [
    {
     "type": "text",
     "center": true,
-    "html": "<p>ECD: Zoe Kessler</p><p>CW: <a href=\"https://lukas-pearson.squarespace.com/\" target=\"_blank\" rel=\"noopener\">Lukas Pearson</a></p>"
+    "html": "<p>ECD: Zoe Kessler</p><p>CW: <a href=\"https://lukas-pearson.squarespace.com/\" target=\"_blank\" rel=\"noopener\">Lukas Pearson</a></p><p>Sr Art Director: Jennifer Yi</p>"
    }
   ]
  },
@@ -1997,6 +1997,76 @@ window.PROJECT_PAGES = [
     "src": "https://player.vimeo.com/video/154608881?wmode=opaque&api=1",
     "ratio": 1.7778,
     "caption": "Rich People Guide dot com"
+   }
+  ]
+ },
+ {
+  "slug": "lottery-scratch-off",
+  "title": "NY Lottery: Scratch-Off Games",
+  "content": [
+   {
+    "type": "text",
+    "html": "<p>Our days are full of tedious moments. And the same-old same-old gets, well, old. It’s in the dullest parts of our daily routines that we could really use a playful break from the expected. And that’s where New York Lottery Scratch-Off Games come in. When you play a Scratch-Off Game, your routine suddenly isn’t so routine anymore, giving you a little boost of excitement to your day.</p>",
+    "center": true
+   },
+   {
+    "type": "video",
+    "src": "media/lottery-scratch-off/water-cooler.mp4",
+    "ratio": 1.7778,
+    "caption": "Water Cooler :30",
+    "poster": "media/lottery-scratch-off/water-cooler.jpg"
+   },
+   {
+    "type": "video",
+    "src": "media/lottery-scratch-off/phone-jamz.mp4",
+    "ratio": 1.7778,
+    "caption": "Phone Jamz :30",
+    "poster": "media/lottery-scratch-off/phone-jamz.jpg"
+   },
+   {
+    "type": "video",
+    "src": "media/lottery-scratch-off/it-hammock.mp4",
+    "ratio": 1.7778,
+    "caption": "IT Hammock :30",
+    "poster": "media/lottery-scratch-off/it-hammock.jpg"
+   },
+   {
+    "type": "row",
+    "cols": [
+     {
+      "span": 4,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/lottery-scratch-off/ooh-bus-shelter.jpg",
+          "alt": "Bus shelter ad: rows of identical salads interrupted by a Set for Life scratch-off ticket. Take a break from the expected."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "span": 8,
+      "items": [
+       {
+        "type": "image",
+        "images": [
+         {
+          "src": "media/lottery-scratch-off/ooh-subway.jpg",
+          "alt": "Subway ad: rows of identical email icons interrupted by a Loose Change scratch-off ticket. Take a break from the expected."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "center": true,
+    "html": "<p>CW: Molly Wilkof</p><p>Director: Aaron Stoller</p><p>OOH/Print: Sherman Winfield</p>"
    }
   ]
  },
